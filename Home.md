@@ -1,1 +1,1 @@
-Welcome to the agility-cassie-doc wiki!
+Welcome to the Agility Robotics Cassie documentation wiki!
