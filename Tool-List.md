@@ -29,12 +29,12 @@ There are four main types of electrical connections made in Cassie, each with th
 
 A few Cassie components require other crimping solutions for a single connections.
 * VectorNav VN-100
-  * Loose Crimps
-  * Crimper
-  * Pre-Crimped Wires
+  * [Loose Housing](https://www.digikey.com/product-detail/en/harwin-inc/M80-4801005/952-2056-ND/3728020)
+  * [Pre-Crimped Wires](https://www.digikey.com/product-detail/en/harwin-inc/M80-9110099/952-2981-ND/4953226)
+  * Loose crimps and a crimper are also available on Digikey but are not recommended due to the price and infrequency of use
 * X8R Radio Receiver
-  * Loose Crimps
-  * Crimper
+  * [Loose Crimps/Housings](https://www.pololu.com/product/1926)
+  * [Crimper](https://www.pololu.com/product/1928)
 * Battery Data Connection
   * Loose Crimps
     * [Male](https://www.digikey.com/product-detail/en/molex-llc/0016020077/WM2563CT-ND/1656205)
