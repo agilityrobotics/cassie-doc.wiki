@@ -2,7 +2,7 @@
 
 ### [[Home]]
 =============
-## [[Cassie Kinematic Model]]
+## [[Kinematic Model]]
 * [[Pelvis]]
 
 
