@@ -1,6 +1,6 @@
 [[Images/Agility Robotics Logo Icon.png]]
 
-[[Home]]
+#### [[Home]]
 
 Cassie Manual
 =============
