@@ -7,6 +7,7 @@ Cassie Manual
 ### General Robot Information
 * [[Safety]]
 * [[Radio Controller]]
+* [[Tool List]]
 
 ### Software Tutorials
 * [[Update Battery Firmware]]
