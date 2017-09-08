@@ -32,7 +32,7 @@ A few Cassie components require other crimping solutions for a single connection
   * Loose Crimps
   * Crimper
   * Pre-Crimped Wires
-* Radio
+* X8R Radio Receiver
   * Loose Crimps
   * Crimper
 * Battery Data Connection
