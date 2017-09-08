@@ -1,4 +1,4 @@
-![Agility Logo](Images/Agility-Robotics-Logo-Icon.png | width = 200)
+![Agility Logo](Images/Agility-Robotics-Logo-Icon.png =200x200)
 
 [[Home]]
 
