@@ -24,4 +24,33 @@ If the **PAGE** button is pressed (not held) while on the basic Cassie status pa
 
 # INPUT CONFIGURATION
 
+The functions of each switch and joystick can be customized in the customer’s program. The value of each of the radio’s channels can be accessed as a 16 element array returned by *outputs.getRadioChannels()*, or individually by *outputs.getRadioChannel(channel)*. The relationship between the radio channels and the physical switches is summarized in the table below.
+
+| Channel | Switch | Function |
+| ------- | ------ | -------- |
+| 1 | LV (Left Joystick Vertical) | Continuous value between -1 and +1 |
+| 2 | LH (Left Joystick Horizontal) | Continuous value between -1 and +1 |
+| 3 | RV (Right Joystick Vertical) | Continuous value between -1 and +1 |
+| 4 | RH (Right Joystick Horizontal) | Continuous value between -1 and +1 |
+| 5 | S1 | Continuous value between -1 and +1 |
+| 6 | S2 | Continuous value between -1 and +1 |
+| 7 | LS (Left Slider) | Continuous value between -1 and +1 |
+| 8 | RS (Right Slider) | Continuous value between -1 and +1 |
+| **9** | **SA** | **Reserved for STO. Robot is able to move when SA = 1** |
+| 10 | SB | Tri-state, can be -1, 0 or +1 |
+| 11 | SC | Tri-state, can be -1, 0 or +1 |
+| 12 | SD | Tri-state, can be -1, 0 or +1 |
+| 13 | SE | Tri-state, can be -1, 0 or +1 |
+| 14 | SF | Tri-state, can be -1, 0 or +1 |
+| 15 | SG | Tri-state, can be -1, 0 or +1 |
+| 16 | SH | -1 when held, +1 when released |
+
+There are some useful screens on the radio for monitoring switch inputs. These can be reached by holding the **EXIT** key until the initial screen appears. From here, press **PAGE** to cycle through several screens that show information about the state of the switches and joysticks.
+
+The channels monitor screen is particularly useful for checking the neutral position of each input and determining if re-calibration is necessary.
+
 # CALIBRATION
+
+Occasionally the potentiometers that measure the location of each of the joysticks and sliders might drift, resulting in a slight offset in the inputs, even if the physical switch is in its neutral position. This can be fixed by re-calibrating the radio. From the starting screen (turn the radio off and on again, or hold the **EXIT** button), hold the **MENU** button for ~1 second. This will take to the following screen:
+
+From here, press the **PAGE** button until you get to the calibration page (9/9, shown below), and follow the instructions. When zeroing the sliders (not the joysticks), be careful not to press too hard into the hard stops, as that will make those sliders flex back slightly, and then they will never output max or min values when resting at their hard stops. 
