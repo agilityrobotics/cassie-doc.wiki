@@ -1,3 +1,3 @@
 Welcome to the Agility Robotics Cassie documentation wiki!
 
-[[Images/Cassie Crouched Render.png]]
+[[Images/perspective-45fov.png]]
