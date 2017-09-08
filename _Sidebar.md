@@ -1,4 +1,4 @@
-![Agility Logo](Images/Agility Robotics Logo Icon.png)
+![Agility Logo](Images/Agility-Robotics-Logo-Icon.png)
 
 [[Home]]
 
