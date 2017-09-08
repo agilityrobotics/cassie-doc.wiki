@@ -5,6 +5,11 @@ Below is a list of all recommended tools for maintaining a Cassie robot.
   * We recommend a set of T-Handles for better torque feedback to reduce the chance of stripping any screws and a set of L-Handles for hard to reach spots.
 * Screwdriver set with a good range of sizes.
 
+# Electrical
+* A digital multi-meter and oscilloscope/logic analyzer can be useful for troubleshooting.
+  * Fast continuity mode response will prevent false negatives
+  * An oscilloscope/logic analyzer with bandwidth >=100MHz is sufficient
+
 # Wiring
 There are four main types of electrical connections made in Cassie, each with their own crimping solution.
 * Signal/Low Current (**< 1A**) Power Connections: Molex Picoblade
