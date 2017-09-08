@@ -21,3 +21,20 @@ There are four main types of electrical connections made in Cassie, each with th
 * Ethernet: RJ45
   * Loose Crimps
   * Crimper
+
+A few Cassie components require other crimping solutions for a single connections.
+* VectorNav VN-100
+  * Loose Crimps
+  * Crimper
+  * Pre-Crimped Wires
+* Radio
+  * Loose Crimps
+  * Crimper
+* Battery Data Connection
+  * Loose Crimps
+    * [Male] (https://www.digikey.com/product-detail/en/molex-llc/0016020077/WM2563CT-ND/1656205)
+    * [Female] (https://www.digikey.com/product-detail/en/molex-llc/16-02-0069/WM2562CT-ND/1656204)
+  * Loose Housing
+    * [Male] (https://www.digikey.com/product-detail/en/molex-llc/0701070005/WM2537-ND/208911)
+    * [Female] (https://www.digikey.com/product-detail/en/molex-llc/50-57-9406/WM2904-ND/115038)
+  * [Crimper] (https://www.digikey.com/products/en?mpart=0638111000&v=900)
