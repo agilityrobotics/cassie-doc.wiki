@@ -25,8 +25,8 @@ There are four main types of electrical connections made in Cassie, each with th
   * Housings
   * Crimper
 * Ethernet: RJ45
-  * Crimps
-  * Crimper
+  * [Crimps](https://www.digikey.com/product-detail/en/cinch-connectivity-solutions-aim-cambridge/32-5998UL/J10089-ND/2096751)
+  * [Crimper](https://www.digikey.com/product-detail/en/jonard-tools/UC-864/K582-ND/3880239)
 
 A few Cassie components require other crimping solutions for a single connections.
 * VectorNav VN-100
