@@ -1,9 +1,8 @@
 [[Images/Agility Robotics Logo Icon.png]]
 
-#### [[Home]]
-
 Cassie Manual
 =============
+#### [[Home]]
 
-### Firmware
-[[Update Medulla Firmware]]
+### General Robot Information
+* [[Safety]]
