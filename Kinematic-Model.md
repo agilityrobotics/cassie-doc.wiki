@@ -1,5 +1,6 @@
 # Cassie Kinematic Model
 
+[[Images/00-cassie.png]]
 
 Robot-forward along the X axis (red).
 Robot-up along the Z axis (blue).
