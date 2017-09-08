@@ -6,3 +6,8 @@ Cassie Manual
 
 ### General Robot Information
 * [[Safety]]
+
+### Software Tutorials
+* [[Update Battery Firmware]]
+* [[Update Medulla Firmware]]
+* [[Update Medulla ESI]]
