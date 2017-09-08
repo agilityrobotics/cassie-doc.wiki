@@ -18,12 +18,14 @@ There are four main types of electrical connections made in Cassie, each with th
   * [Crimper](https://www.digikey.com/product-detail/en/molex-llc/0638190300/WM9984-ND/2193029)
   * [Pre-Crimped Wires](https://www.digikey.com/products/en/cable-assemblies/jumper-wires-pre-crimped-leads/453?k=picoblade&k=&pkeyword=picoblade&pv317=7&FV=ffe001c5&mnonly=0&ColumnSort=0&page=1&stock=1&quantity=0&ptm=0&fid=0&pageSize=500)
 * Medium Current (**< 8.5A**) Power Connections: Molex Micro-Fit Jr.
-  * Loose Crimps
-  * Crimper
+  * [Crimps]()
+  * [Housings]()
+  * [Crimper]()
+  * [Pre-Crimped Wires]()
 * High Current (**< 45A**) Power Connections: Anderson Power Pole PP45
-  * Crimps
-  * Housings
-  * Crimper
+  * [Crimps](https://powerwerx.com/anderson-261g2-powerpole-contact-pp45)
+  * [Housings](https://powerwerx.com/anderson-powerpole-colored-housings)
+  * [Crimper](https://powerwerx.com/tricrimp-powerpole-connector-crimping-tool)
 * Ethernet: RJ45
   * [Crimps](https://www.digikey.com/product-detail/en/cinch-connectivity-solutions-aim-cambridge/32-5998UL/J10089-ND/2096751)
   * [Crimper](https://www.digikey.com/product-detail/en/jonard-tools/UC-864/K582-ND/3880239)
