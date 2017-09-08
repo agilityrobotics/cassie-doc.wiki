@@ -6,4 +6,4 @@ Cassie Manual
 =============
 
 ### Firmware
-[[Updating Medulla Firmware]]
+[[Update Medulla Firmware]]
