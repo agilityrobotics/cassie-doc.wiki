@@ -1,4 +1,4 @@
-[[Images/Agility Robotics Logo Icon.png]]
+[[/Images/Agility Robotics Logo Icon.png]]
 
 Cassie Manual
 =============
