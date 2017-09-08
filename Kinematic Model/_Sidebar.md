@@ -1,16 +1,8 @@
-[[Images/Agility Robotics Logo Icon.png]]
+[[/Images/Agility Robotics Logo Icon.png]]
 
-Cassie Manual
+### [[Home]]
 =============
-#### [[Home]]
+## [[Cassie Kinematic Model]]
+* [[Pelvis]]
 
-### General Robot Information
-* [[Safety]]
-* [[Radio Controller]]
-* [[Tool List]]
-* [[Battery Use Guidelines]]
 
-### Software Tutorials
-* [[Update Battery Firmware]]
-* [[Update Medulla Firmware]]
-* [[Update Medulla ESI]]
