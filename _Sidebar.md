@@ -8,6 +8,7 @@ Cassie Manual
 * [[Safety]]
 * [[Radio Controller]]
 * [[Tool List]]
+* [[Battery Use Guidelines]]
 
 ### Software Tutorials
 * [[Update Battery Firmware]]
