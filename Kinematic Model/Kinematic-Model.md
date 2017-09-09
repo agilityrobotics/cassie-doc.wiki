@@ -14,4 +14,4 @@ Neutral pose aligns all leg coordinate frames, straightening the leg.
 
 The following pages detail the left leg's links. The right leg has identical orientations, and negates all offsets in the global Y dimension.
 
-<img src="/Images/00-cassie.PNG" alt="Cassie" height="395" width="187" />
+<img src="../Images/00-cassie.PNG" alt="Cassie" height="395" width="187" />
