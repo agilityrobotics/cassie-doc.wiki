@@ -1,28 +1,31 @@
-# ROBOT USE
+# Robot Operation
 
-* **DO NOT** plug/unplug battery while either power switch is in the on position
-* **DO NOT** attempt to power the robot with a discharged battery
+* **DO NOT** plug/unplug battery while either power switch is in the on position.
+* **DO NOT** attempt to power the robot with a discharged battery.
+* **DO NOT** leave battery plugged into robot overnight ro when not in use to prevent over accidental over discharge.
 
-# CHARGING
+# Charger Operation
 
-* When plugging or unplugging the battery from the charger, **ALWAYS** connect/disconnect the data lines first
-* **DO NOT** unplug the power connection if charger indicator is not green
-* **DO NOT** use any charger other than the one provided with Cassie
-* **DO** charge in an open and well ventilated area away from bystanders
+* When connecting the battery to the charger, **ALWAYS** connect the power cable first then the data cable.
+* When disconnecting the battery from the charger, **ALWAYS** disconnect the data cable first then the power cable.
+* **DO NOT** unplug the power cable if charger indicator is not green.
+* **DO NOT** use any charger other than the one provided with Cassie.
+* **DO** charge in an open and well ventilated area away from bystanders.
 
-# IN CASE OF BATTERY DAMAGE
+# Battery Damage Guidelines
 
 Battery damage includes, but is not limited to:
   * Short circuit
   * Drop, crush, shock, vibration, or piercing
   * Temperature in excess of 60 C°
-  * Exposure to fire/submersion in water
+  * Exposure to fire or submersion in water
 
 If a battery begins venting or catches on fire, evacuate the area and call the fire department.
 
 Battery fires can be extinguished using the same fire extinguisher as for a traditional combustible fire. **DO NOT** use a Class D extinguisher as these are meant to extinguish Lithium metal fires and will not be effective.
 
-# GUIDELINES TO PROLONG THE LIFE OF YOUR BATTERY
-* Depth of discharge is an important factor in the cycle life of your battery. Repeated deep cycles to 0% will negatively impact the lifetime of your pack, as will repeated shallow cycles to above 90%
-* Storing your batteries at or below room temperature will limit self discharge and increase cycle life
+# Best Practices
+In order to prolong your battery life, please refer to the following tips. 
+* Depth of discharge is an important factor in the cycle life of your battery. Repeated deep cycles to 0% will negatively impact the lifetime of your pack, as will repeated shallow cycles to above 90%.
+* Storing your batteries at or below room temperature will limit self discharge and increase cycle life.
 * Your battery will lose ~5% charge in the first 24 hours after charging and another ~5% per month due to self discharge, so exercise caution storing batteries for extended periods. A fully discharged battery that is stored for more than a few days may be unrecoverable.
