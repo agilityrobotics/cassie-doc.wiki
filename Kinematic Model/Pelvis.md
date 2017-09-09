@@ -10,7 +10,7 @@ m = 10.33 kg
 J = |  169  | 84066 |  516   | kg.mm^2
     | 15026 |  516  | 112770 |
 
-p = [ 50.7 | 0 | 28.4 ] mm, center of mass
+COM = [ 50.7 | 0 | 28.4 ] mm
 ```
 
 ### Pelvis COM --> Abduction gimbal origin
