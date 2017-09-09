@@ -15,4 +15,4 @@ Cassie Manual
 * [[Update Medulla Firmware]]
 * [[Update Medulla ESI]]
 
-### [[/Kinematic Model]]
+### [[Kinematic Model]]
