@@ -2,8 +2,8 @@
   
 ### Rigid Bodies on Cassie
  
---- [[Pelvis|Kinematic Model: Pelvis]] --- [[Yaw|Kinematic Model: Yaw]] --- [[Hip|Kinematic Model: Hip]] --- [[Thigh|Kinematic Model: Thigh]] --- [[Knee|Kinematic Model: Knee]] --- [[Shin|Kinematic Model: Shin]] --- [[Tarsus|Kinematic Model: Tarsus]] --- [[Toe|Kinematic Model: Toe]] ---  
---- [[Knee Spring|Kinematic Model: Knee Spring]] --- [[Heel Spring|Kinematic Model: Heel Spring]] --- [[Toe Output Crank|Kinematic Model: Toe Output Crank]] ---  [[Plantar Rod|Kinematic Model: Plantar Rod]] --- [[Achilles Rod|Kinematic Model: Achilles Rod]] ---  
+--- [[Pelvis|Pelvis Model]] --- [[Yaw|Yaw Model]] --- [[Hip|Hip Model]] --- [[Thigh|Thigh Model]] --- [[Knee|Knee Model]] --- [[Shin|Shin Model]] --- [[Tarsus|Tarsus Model]] --- [[Toe|Toe Model]] ---  
+--- [[Knee Spring|Knee Spring Model]] --- [[Heel Spring|Heel Spring Model]] --- [[Toe Output Crank|Toe Output Crank Model]] ---  [[Plantar Rod|Plantar Rod Model]] --- [[Achilles Rod|Achilles Rod Model]] ---  
   
 ---  
   
