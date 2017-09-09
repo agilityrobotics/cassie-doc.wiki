@@ -4,9 +4,13 @@
 
 ### Body Properties:
 ```
-    | 94158 |  169  | 15026  |                    m = 10.33 kg, mass
-J = |  169  | 84066 |  516   | kg.mm^2, inertia   
-    | 15026 |  516  | 112770 |                    p = [ 50.7 | 0 | 28.4 ] mm, center of mass
+m = 10.33 kg
+
+    | 94158 |  169  | 15026  |                   
+J = |  169  | 84066 |  516   | kg.mm^2
+    | 15026 |  516  | 112770 |
+
+p = [ 50.7 | 0 | 28.4 ] mm, center of mass
 ```
 
 ### Pelvis COM --> Abduction gimbal origin
