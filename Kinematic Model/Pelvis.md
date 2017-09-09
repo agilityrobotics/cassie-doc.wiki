@@ -1,6 +1,7 @@
 # Kinematic Model: Pelvis
 
-<img src="../wiki/Images/01-pelvis.png" alt="Pelvis" height="378">
+<img src="../wiki/Images/01-pelvis.png" alt="Pelvis" height="378">  
+
 ### Body Properties:
 ```
     | 94158 |  169  | 15026  |                    m = 10.33 kg, mass
