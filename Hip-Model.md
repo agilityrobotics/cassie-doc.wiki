@@ -7,7 +7,7 @@
 
 # Hip
 
-<img src="../wiki/Images/03-hip.png" alt="Pelvis" height="375">  
+<img src="../wiki/Images/03-hip.png" alt="Hip" height="375">  
 
 ### Body Properties:
 ```
@@ -20,7 +20,7 @@ J = |  0.2 | 6076 |    0 | kg.mm^2
 COM = [ -55.7 | 0 | 0 ] mm
 ```
 
-### Connects to --> [[Thigh|Kinematic Model: Thigh]]
+### Connects to --> [[Thigh|Thigh Model]]
 ```
      | 1 | 0 | 0 | 0 |                   
 T  = | 0 | 1 | 0 | 0 |
