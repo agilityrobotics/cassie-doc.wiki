@@ -7,7 +7,7 @@
 
 # Yaw
 
-<img src="../wiki/Images/02-yaw.png" alt="Pelvis" height="375">  
+<img src="../wiki/Images/02-yaw.png" alt="Yaw" height="375">  
 
 ### Body Properties:
 ```
