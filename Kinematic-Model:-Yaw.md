@@ -13,7 +13,7 @@ J = |  0.7 | 5586 |  2.6 | kg.mm^2
 COM = [ 25.7 | 0.1 | 17.9 ] mm
 ```
 
-### Connects to --> [Hip][Kinematic Model: Hip]
+### Connects to --> [Hip](Kinematic Model: Hip)
 ```
      |  0 | 1 |  0 |   0 |                   
 T  = |  0 | 0 | -1 |   0 |
