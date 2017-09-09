@@ -5,7 +5,7 @@
   
 ---  
 
-# Kinematic Model: Hip
+# Hip
 
 <img src="../wiki/Images/03-hip.png" alt="Pelvis" height="375">  
 
