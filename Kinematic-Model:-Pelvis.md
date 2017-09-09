@@ -1,6 +1,6 @@
 # Kinematic Model: Pelvis
 
-<img src="../wiki/Images/01-pelvis.png" alt="Pelvis" height="378">  
+<img src="../wiki/Images/01-pelvis.png" alt="Pelvis" height="375">  
 
 ### Body Properties:
 ```
@@ -21,7 +21,7 @@ T1 = | 0  | 1 | 0 | 135 |
      | 0  | 0 | 0 |  1  |
 ```
 
-### Abduction gimbal origin --> Yaw gimbal origin
+### Abduction gimbal origin --> [[Yaw gimbal|Kinematic Model: Yaw]] origin
 ```
      | 0 | 0 | -1 |  0  |                   
 T2 = | 0 | 1 | 0  |  0  |
