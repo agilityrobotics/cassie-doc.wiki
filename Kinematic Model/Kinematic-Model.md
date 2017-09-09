@@ -1,6 +1,5 @@
 # Cassie Kinematic Model  
   
----  
   
 ### Rigid Bodies on Cassie
  
