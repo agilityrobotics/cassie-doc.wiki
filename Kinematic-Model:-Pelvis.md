@@ -3,7 +3,7 @@
   
 ---  
 
-# Kinematic Model: Pelvis
+# Pelvis
 
 <img src="../wiki/Images/01-pelvis.png" alt="Pelvis" height="375">  
 
