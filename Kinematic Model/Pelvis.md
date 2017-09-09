@@ -1,54 +1,33 @@
 # Kinematic Model: Pelvis
 
-[[Images/01-pelvis.png]]
-
+<img src="../wiki/Images/01-pelvis.png" alt="Pelvis" height="378">
+### Body Properties:
 ```
-% Body properties
-J = [ 94158,   169,  15026
-        169, 84066,    516
-      15026,   516, 112770 ]; % kg.mm^2, inertia
+    | 94158 |  169  | 15026  |                    m = 10.33 kg, mass
+J = |  169  | 84066 |  516   | kg.mm^2, inertia   
+    | 15026 |  516  | 112770 |                    p = [ 50.7 | 0 | 28.4 ] mm, center of mass
 ```
 
-| J |||
-| --- | --- | --- |
-| 0923 | 2039| 20934 |
-| 2903 | 0293 | 023 |
+### Pelvis COM --> Abduction gimbal origin
+```
+     | 0  | 0 | 1 |  21 |                   
+T1 = | 0  | 1 | 0 | 135 |
+     | -1 | 0 | 0 |  0  |                  
+     | 0  | 0 | 0 |  1  |
+```
 
-m = 10.33;                    % kg, mass
+### Abduction gimbal origin --> Yaw gimbal origin
+```
+     | 0 | 0 | -1 |  0  |                   
+T2 = | 0 | 1 | 0  |  0  |
+     | 1 | 0 | 0  | -70 |                  
+     | 0 | 0 | 0  |  1  |
+```
 
-p = [ 50.7, 0, 28.4 ]';       % mm, center of mass
+### Abduction Motor Specs
 
-
-% ------------------------------------------------
-
-% Coordinate frame --> Abduction gimbal
-
-H1_rot = [  0,  0,  1
-
-            0,  1,  0
-
-           -1,  0,  0 ];
-
-H1_offset = [ 21, 135, 0 ]'; % mm
-
-% Abduction gimbal --> Yaw gimbal
-
-H2_rot = [ 0,  0, -1
-
-           0,  1,  0
-
-           1,  0,  0 ];
-
-H2_offset = [ 0, 0, -70 ]'; % mm
-
-R1_min =  -15; % deg
-
-R1_max = 22.5; % deg
-
-G      =   25; % speed reduction
-
-T_max  =  4.5; % N.m, max motor torque
-
-w_max  = 2900; % rpm, max motor speed
-
-J_hs   =   61; % kg.mm^2, high-speed shaft inertia
+**ROM**                 =  -15 to 22.5 deg  
+**Gear ratio**          =   25:1 speed reduction  
+**Max motor torque**    =   4.5 N-m  
+**Max motor speed**     =   2900 rpm  
+**Motor shaft inertia** =   61 kg.mm^2  
