@@ -1,4 +1,9 @@
-# Kinematic Model: Yaw
+--- [[Pelvis|Kinematic Model: Pelvis]] --- [[Yaw|Kinematic Model: Yaw]] --- [[Hip|Kinematic Model:Hip]] --- [[Thigh|Kinematic Model:Thigh]] --- [[Knee|Kinematic Model: Knee]] --- [[Shin|Kinematic Model: Shin]] --- [[Tarsus|Kinematic Model: Tarsus]] --- [[Toe|Kinematic Model: Toe]] ---  
+--- [[Knee Spring|Kinematic Model: Knee Spring]] --- [[Heel Spring|Kinematic Model: Heel Spring]] --- [[Toe Output Crank|Kinematic Model: Toe Output Crank]] ---  [[Plantar Rod|Kinematic Model: Plantar Rod]] --- [[Achilles Rod|Kinematic Model: Achilles Rod]] ---  
+  
+---  
+
+# Yaw
 
 <img src="../wiki/Images/02-yaw.png" alt="Pelvis" height="375">  
 
