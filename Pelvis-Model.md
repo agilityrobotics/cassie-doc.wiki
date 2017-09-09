@@ -28,7 +28,7 @@ T1 = | 0  | 1 | 0 | 135 |
      | 0  | 0 | 0 |  1  |
 ```
 
-### Abduction gimbal origin --> [[Yaw gimbal|Kinematic Model: Yaw]] origin
+### Abduction gimbal origin --> [[Yaw gimbal|Yaw Model]] origin
 ```
      | 0 | 0 | -1 |  0  |                   
 T2 = | 0 | 1 | 0  |  0  |
