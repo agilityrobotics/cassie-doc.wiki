@@ -1,6 +1,5 @@
 # Cassie Kinematic Model  
   
-  
 ### Rigid Bodies on Cassie
  
 --- [[Pelvis|Kinematic Model: Pelvis]] --- [[Yaw|Kinematic Model: Yaw]] --- [[Hip|Kinematic Model:Hip]] --- [[Thigh|Kinematic Model:Thigh]] --- [[Knee|Kinematic Model: Knee]] --- [[Shin|Kinematic Model: Shin]] --- [[Tarsus|Kinematic Model: Tarsus]] --- [[Toe|Kinematic Model: Toe]] ---  
