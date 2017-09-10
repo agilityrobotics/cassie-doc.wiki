@@ -10,3 +10,11 @@
 --- [[Abduction/Yaw Motors|Abduction and Yaw Motors]] --- [[Hip/Thigh Motors|Hip and Thigh Motors]] --- Toe Motor ---  
 
 ---   
+  
+## Toe Motor Specs  
+
+**ROM**                 =  -140 to -30 deg  
+**Gear ratio**          =   50:1 speed reduction  
+**Max motor torque**    =   0.9 N-m  
+**Max motor speed**     =   5500 rpm  
+**Motor shaft inertia** =   4.9 kg.mm^2  
