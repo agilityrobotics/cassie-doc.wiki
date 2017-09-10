@@ -11,26 +11,32 @@
 
 ### Body Properties:
 ```
-m = 1.17 kg
+m = 5.52 kg
 
-    |  842 |  0.2 | -0.6 |                   
-J = |  0.2 | 6076 |    0 | kg.mm^2
-    | -0.6 |    0 | 6436 |
+    |  17969 |   284 | -11685 |                   
+J = |    284 | 56284 |    -19 | kg.mm^2
+    | -11685 |   -19 |  49756 |
 
-COM = [ -55.7 | 0 | 0 ] mm
+COM = [ 59.5 | 0.1 | -35.8 ] mm
 ```
 
-### Connects to --> [[Thigh|Kinematic Model: Thigh]]
+### Connects to --> [[Knee|Knee Model]]
 ```
-     | 1 | 0 | 0 | 0 |                   
-T  = | 0 | 1 | 0 | 0 |
-     | 0 | 0 | 1 | 0 |                  
-     | 0 | 0 | 0 | 1 |
+     | 1 | 0 | 0 | 120 |                   
+H1 = | 0 | 1 | 0 |   0 |
+     | 0 | 0 | 1 | 4.5 |                  
+     | 0 | 0 | 0 |   1 |
 ```  
-### Hip Motor Specs  
+### Knee Motor Specs  
 
-**ROM**                 =  -50 to 80 deg  
+**ROM**                 =  -164 to -37 deg  
 **Gear ratio**          =   16:1 speed reduction  
 **Max motor torque**    =   12.2 N-m  
 **Max motor speed**     =   1300 rpm  
 **Motor shaft inertia** =   365 kg.mm^2  
+
+### Connects to --> [[Achilles Rod End|Achilles Rod Model]]  
+```
+Spherical joint:
+P1 = [ 0 | 0 | 45 ] mm
+```
