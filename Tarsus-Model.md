@@ -49,4 +49,5 @@ H3 = | 0 | 1 | 0 | -40 |
      | 0 | 0 | 0 |   1 |
 ```  
   
-Tarsus is 13 degrees from parallel to the [[thigh|Thigh Model]] for an undeflected heel spring. Spring deflection adds to this constant offset
+Tarsus is 13 degrees from parallel to the [[thigh|Thigh Model]] for an undeflected heel spring. Spring deflection adds to this constant offset.  
+### R1 is driven by [[Toe Motor|Toe Motor]].
