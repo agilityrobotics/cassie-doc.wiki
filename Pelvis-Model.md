@@ -41,11 +41,3 @@ H2 = | 0 | 1 | 0  |  0  |
      | 1 | 0 | 0  | -70 |                  
      | 0 | 0 | 0  |  1  |
 ```
-
-### Abduction Motor Specs
-
-**ROM**                 =  -15 to 22.5 deg  
-**Gear ratio**          =   25:1 speed reduction  
-**Max motor torque**    =   4.5 N-m  
-**Max motor speed**     =   2900 rpm  
-**Motor shaft inertia** =   61 kg.mm^2  
