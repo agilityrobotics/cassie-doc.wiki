@@ -33,3 +33,4 @@ H1 = | 0 | 1 | 0 | 0 |
      | 0 | 0 | 1 | 0 |                  
      | 0 | 0 | 0 | 1 |
 ```  
+### R1 driven by [[Hip Motor|Hip and Knee Motors]].
