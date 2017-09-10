@@ -7,7 +7,7 @@
 
 # Shin
 
-<img src="../wiki/Images/06-shin.png" alt="Shin" height="375">  
+<img src="../wiki/Images/07-shin.png" alt="Shin" height="375">  
 
 ### Body Properties:
 ```
@@ -20,7 +20,7 @@ J = | 334 | 34132 |     0 | kg.mm^2
 COM = [ 183.4 | 1.2 | 0.2 ] mm
 ```
   
-### Connects to --> [[Ankle|Ankle Model]]
+### Connects to --> [[Tarsus|Tarsus Model]]
 ```
      | 1 | 0 | 0 | 434.76 |                   
 H1 = | 0 | 1 | 0 |     20 |
