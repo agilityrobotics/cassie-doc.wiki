@@ -37,6 +37,6 @@ H1 = | 0 | 1 | 0 |   0 |
 
 ### Connects to --> [[Achilles Rod End|Achilles Rod Model]]  
 ```
-Spherical joint:
+Spherical Joint
 P1 = [ 0 | 0 | 45 ] mm
 ```
