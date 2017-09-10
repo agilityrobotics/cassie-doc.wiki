@@ -1,11 +1,17 @@
-### [[Rigid Bodies on Cassie|Kinematic Model]]
+## [[Cassie Kinematic Model|Kinematic Model]]  
+
+### Rigid Bodies on Cassie
  
 --- [[Pelvis|Pelvis Model]] --- [[Yaw|Yaw Model]] --- [[Hip|Hip Model]] --- [[Thigh|Thigh Model]] --- [[Knee|Knee Model]] --- [[Shin|Shin Model]] --- [[Tarsus|Tarsus Model]] --- [[Toe|Toe Model]] ---  
 --- [[Knee Spring|Knee Spring Model]] --- [[Heel Spring|Heel Spring Model]] --- [[Toe Output Crank|Toe Output Crank Model]] --- [[Plantar Rod|Plantar Rod Model]] --- Achilles Rod ---  
   
----  
+### Motors in Cassie
+  
+--- [[Abduction/Yaw Motors|Abduction and Yaw Motors]] --- [[Hip/Thigh Motors|Hip and Thigh Motors]] --- [[Toe Motor|Toe Motor]] ---  
 
-# Achilles Rod
+---   
+
+## Achilles Rod
 
 <img src="../wiki/Images/12-achilles-rod.png" alt="Achilles Rod" height="375">  
 
