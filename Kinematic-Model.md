@@ -1,5 +1,5 @@
-## Cassie Kinematic Model  
-  
+## Cassie Kinematic Model 
+
 ### Rigid Bodies on Cassie
  
 --- [[Pelvis|Pelvis Model]] --- [[Yaw|Yaw Model]] --- [[Hip|Hip Model]] --- [[Thigh|Thigh Model]] --- [[Knee|Knee Model]] --- [[Shin|Shin Model]] --- [[Tarsus|Tarsus Model]] --- [[Toe|Toe Model]] ---  
@@ -8,8 +8,10 @@
 ### Motors in Cassie
   
 --- [[Abduction/Yaw Motors|Abduction and Yaw Motors]] --- [[Hip/Knee Motors|Hip and Knee Motors]] --- [[Toe Motor|Toe Motor]] ---  
+  
+### [[STL Meshes|STL Meshes]]  
 
----  
+---   
   
 ### General Information
 
