@@ -1,4 +1,4 @@
-# [[Cassie Kinematic Model|Kinematic Model]]  
+## [[Cassie Kinematic Model|Kinematic Model]]  
 
 ### Rigid Bodies on Cassie
  
@@ -11,7 +11,7 @@
 
 ---   
 
-# Pelvis
+## Pelvis
 
 <img src="../wiki/Images/01-pelvis.png" alt="Pelvis" height="375">  
 
