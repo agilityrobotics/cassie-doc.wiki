@@ -1,4 +1,4 @@
-# [[Cassie Kinematic Model|Kinematic Model]]  
+## [[Cassie Kinematic Model|Kinematic Model]]  
 
 ### Rigid Bodies on Cassie
  
@@ -11,7 +11,7 @@
 
 ---  
 
-# Thigh
+## Thigh
 
 <img src="../wiki/Images/04-thigh.png" alt="Thigh" height="375">  
 
