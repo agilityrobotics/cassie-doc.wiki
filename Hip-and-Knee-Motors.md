@@ -7,10 +7,10 @@
   
 ### Motors in Cassie
   
---- [[Abduction/Yaw Motors|Abduction and Yaw Motors]] --- Hip/Thigh Motors --- [[Toe Motor|Toe Motor]] ---  
+--- [[Abduction/Yaw Motors|Abduction and Yaw Motors]] --- Hip/Knee Motors --- [[Toe Motor|Toe Motor]] ---  
 
 ---   
-## Hip/Thigh Motor Specs  
+## Hip/Knee Motor Specs  
 
 **ROM**                 =  -50 to 80 deg  
 **Gear ratio**          =   16:1 speed reduction  
