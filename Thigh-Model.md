@@ -38,4 +38,5 @@ H1 = | 0 | 1 | 0 |   0 |
 ```
 Spherical Joint
 P1 = [ 0 | 0 | 45 ] mm
-```
+```  
+### R1 driven by [[Knee Motor|Hip and Knee Motors]].
