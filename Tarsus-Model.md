@@ -33,14 +33,6 @@ H1 = | 0 | 1 | 0 |   -34 |
      | 0 | 0 | 1 | 22.75 |                  
      | 0 | 0 | 0 |     1 |
 ```  
-
-### Toe Motor Specs  
-
-**ROM**                 =  -140 to -30 deg  
-**Gear ratio**          =   50:1 speed reduction  
-**Max motor torque**    =   0.9 N-m  
-**Max motor speed**     =   5500 rpm  
-**Motor shaft inertia** =   4.9 kg.mm^2  
   
 ### Connects to --> [[Heel Spring Base|Heel Spring Model]]  
 ```
