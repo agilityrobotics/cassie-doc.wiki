@@ -33,10 +33,3 @@ H1 = | 0 | 1 | 0 | 0 |
      | 0 | 0 | 1 | 0 |                  
      | 0 | 0 | 0 | 1 |
 ```  
-### Hip Motor Specs  
-
-**ROM**                 =  -50 to 80 deg  
-**Gear ratio**          =   16:1 speed reduction  
-**Max motor torque**    =   12.2 N-m  
-**Max motor speed**     =   1300 rpm  
-**Motor shaft inertia** =   365 kg.mm^2  
