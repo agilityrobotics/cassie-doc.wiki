@@ -8,6 +8,8 @@
 ### Motors in Cassie
   
 --- [[Abduction/Yaw Motors|Abduction and Yaw Motors]] --- [[Hip/Knee Motors|Hip and Knee Motors]] --- [[Toe Motor|Toe Motor]] ---  
+  
+### [[STL Meshes|STL Meshes]]  
 
 ---   
 
@@ -16,8 +18,6 @@
 <img src="../wiki/Images/01-pelvis.png" alt="Pelvis" height="375">  
 
 ### Body Properties:
-[[STL Mesh|/STL Models/pelvis.stl]]  
-
 ```
 m = 10.33 kg
 
