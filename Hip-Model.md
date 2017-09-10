@@ -1,4 +1,4 @@
-# [[Cassie Kinematic Model|Kinematic Model]]  
+## [[Cassie Kinematic Model|Kinematic Model]]  
 
 ### Rigid Bodies on Cassie
  
@@ -11,7 +11,7 @@
 
 ---  
 
-# Hip
+## Hip
 
 <img src="../wiki/Images/03-hip.png" alt="Hip" height="375">  
 
