@@ -28,7 +28,7 @@ H1 = | 0 | 1 | 0 |     20 |
      | 0 | 0 | 0 |      1 |
 ```  
   
-### Connects to --> Spring link pivot
+### Connects to --> [[Plantar Rod|Plantar Rod Model]]
 ```
 Offset = [ 132 | -12 | 0 ] mm
 Spring link length = 42 mm
