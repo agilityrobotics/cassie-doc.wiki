@@ -16,6 +16,8 @@
 <img src="../wiki/Images/01-pelvis.png" alt="Pelvis" height="375">  
 
 ### Body Properties:
+[[STL Mesh|/STL Models/pelvis.stl]]  
+
 ```
 m = 10.33 kg
 
