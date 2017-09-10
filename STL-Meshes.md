@@ -1,4 +1,4 @@
-## Cassie Kinematic Model  
+## [[Cassie Kinematic Model|Kinematic Model]]  
   
 ### Rigid Bodies on Cassie
  
