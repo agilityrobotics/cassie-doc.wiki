@@ -28,6 +28,7 @@ End-to-end Toe Length = 180 mm
 ```  
 ### Connects to --> [[Plantar Rod|Plantar Rod Model]]  
 ```
+Spherical Joint
 P1 = [ 55 | 0 | 7.76 ] mm
 ```  
 Kinematically constrained to remain parallel to [[toe output crank|Toe Output Crank Model]]
