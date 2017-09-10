@@ -1,11 +1,13 @@
-### [[Rigid Bodies on Cassie|Kinematic Model]]
+## [[Cassie Kinematic Model|Kinematic Model]]  
+
+### Rigid Bodies on Cassie
  
 --- [[Pelvis|Pelvis Model]] --- [[Yaw|Yaw Model]] --- [[Hip|Hip Model]] --- [[Thigh|Thigh Model]] --- [[Knee|Knee Model]] --- [[Shin|Shin Model]] --- [[Tarsus|Tarsus Model]] --- [[Toe|Toe Model]] ---  
 --- [[Knee Spring|Knee Spring Model]] --- [[Heel Spring|Heel Spring Model]] --- Toe Output Crank ---  [[Plantar Rod|Plantar Rod Model]] --- [[Achilles Rod|Achilles Rod Model]] ---  
   
 ---  
 
-# Toe Output Crank
+## Toe Output Crank
 
 <img src="../wiki/Images/09-toe-output-crank.png" alt="Tarsus" height="375">  
 
