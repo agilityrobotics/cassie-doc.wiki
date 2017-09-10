@@ -1,4 +1,4 @@
-# [[Cassie Kinematic Model|Kinematic Model]]  
+## [[Cassie Kinematic Model|Kinematic Model]]  
 
 ### Rigid Bodies on Cassie
  
@@ -11,7 +11,7 @@
 
 ---  
 
-# Shin
+## Shin
 
 <img src="../wiki/Images/07-shin.png" alt="Shin" height="375">  
 
