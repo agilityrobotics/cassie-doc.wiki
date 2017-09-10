@@ -1,4 +1,4 @@
-# [[Cassie Kinematic Model|Kinematic Model]]  
+## [[Cassie Kinematic Model|Kinematic Model]]  
 
 ### Rigid Bodies on Cassie
  
@@ -11,7 +11,7 @@
 
 ---  
 
-# Tarsus
+## Tarsus
 
 <img src="../wiki/Images/08-tarsus.png" alt="Tarsus" height="375">  
 
