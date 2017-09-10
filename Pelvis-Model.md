@@ -40,4 +40,5 @@ H1 = | 0  | 1 | 0 | 135 |
 H2 = | 0 | 1 | 0  |  0  |
      | 1 | 0 | 0  | -70 |                  
      | 0 | 0 | 0  |  1  |
-```
+```  
+R1 driven by [[abduction motor|Abduction and Yaw Motors]].
