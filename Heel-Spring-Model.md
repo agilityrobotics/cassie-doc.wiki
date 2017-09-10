@@ -23,5 +23,6 @@ k = 2000 N-m/rad
 
 ### Connects to --> [[Achilles Rod|Achilles Rod Model]]
 ```
+Spherical Joint
 P1 = [ 118.77 | -10 | 0 ] mm
 ```  
