@@ -1,4 +1,4 @@
-# [[Cassie Kinematic Model|Kinematic Model]]  
+## [[Cassie Kinematic Model|Kinematic Model]]  
 
 ### Rigid Bodies on Cassie
  
@@ -11,7 +11,7 @@
 
 ---  
 
-# Toe
+## Toe
 
 <img src="../wiki/Images/10-toe.PNG" alt="Toe" height="375">  
 
