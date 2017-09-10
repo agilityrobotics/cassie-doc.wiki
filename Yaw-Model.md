@@ -1,4 +1,4 @@
-# [[Cassie Kinematic Model|Kinematic Model]]  
+## [[Cassie Kinematic Model|Kinematic Model]]  
 
 ### Rigid Bodies on Cassie
  
@@ -11,7 +11,7 @@
 
 ---  
 
-# Yaw
+## Yaw
 
 <img src="../wiki/Images/02-yaw.png" alt="Yaw" height="375">  
 
