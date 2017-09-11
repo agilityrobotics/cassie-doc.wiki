@@ -23,4 +23,4 @@
 
 ## Locations  
 Toe Motor connects [[Tarsus|Tarsus Model]] to [[Toe Output Crank|Toe Output Crank Model]]  
-Controls angle of [[Toe|Toe Model]] via [[Achilles Rod|Achilles Rod Model]]
+Controls angle of [[Toe|Toe Model]] via [[Plantar Rod|Plantar Rod Model]]
