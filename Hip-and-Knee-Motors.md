@@ -20,3 +20,7 @@
 **Max motor torque**    =   12.2 N-m  
 **Max motor speed**     =   1300 rpm  
 **Motor shaft inertia** =   365 kg.mm^2  
+  
+## Locations  
+Hip Motor connects [[Hip|Hip Model]] to [[Thigh|Thigh Model]]  
+Knee Motor connects [[Thigh|Thigh Model]] to [[Knee|Knee Model]]
