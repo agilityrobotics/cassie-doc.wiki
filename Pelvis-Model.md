@@ -28,7 +28,7 @@ J = |   169 | 84066 |   516  | kg.mm^2
 COM = [ 50.7 | 0 | 28.4 ] mm
 ```
 
-### Pelvis COM --> Abduction gimbal origin
+### Pelvis COM --> Abduction Gimbal origin
 ```
      |  0 | 0 | 1 |  21 |                   
 H1 = |  0 | 1 | 0 | 135 |
@@ -36,7 +36,7 @@ H1 = |  0 | 1 | 0 | 135 |
      |  0 | 0 | 0 |   1 |
 ```
 
-### Connects to --> [[Yaw gimbal|Yaw Model]]
+### Connects to --> [[Yaw Gimbal|Yaw Model]]
 ```
      | 0 | 0 | -1 |   0 |                   
 H2 = | 0 | 1 |  0 |   0 |
