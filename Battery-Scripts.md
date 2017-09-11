@@ -9,4 +9,4 @@ The BMSVoltageChecker script is for checking the state of charge of the battery.
 **Imbalance:** Some level of imbalance will occur during discharge of the pack, but a fully charged pack should have less than 0.25% imbalance.
 **State of Charge:** The state of charge estimator is conservative, so at 0% the battery should be charged immediately, but there is no danger of damaging the pack. 
 
-### [[Scripts/BMSVoltageChecker.zip]]
+### [[BMSVoltageChecker.zip|Scripts/BMSVoltageChecker.zip]]
