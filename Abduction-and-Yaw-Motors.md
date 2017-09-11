@@ -20,3 +20,7 @@
 **Max motor torque**    =   4.5 N-m  
 **Max motor speed**     =   2900 rpm  
 **Motor shaft inertia** =   61 kg.mm^2  
+  
+## Locations
+Abduction motor connects [[Abduction Gimbal|Pelvis Model]] to [[Yaw Gimbal|Yaw Model]]  
+Yaw motor connects [[Yaw Gimbal|Yaw Model]] to [[Hip|Hip Model]]
