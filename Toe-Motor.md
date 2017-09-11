@@ -20,3 +20,7 @@
 **Max motor torque**    =   0.9 N-m  
 **Max motor speed**     =   5500 rpm  
 **Motor shaft inertia** =   4.9 kg.mm^2  
+
+## Locations  
+Toe Motor connects [[Tarsus|Tarsus Model]] to [[Toe Output Crank|Toe Output Crank Model]]  
+Controls angle of [[Toe|Toe Model]] via [[Achilles Rod|Achilles Rod Model]]
