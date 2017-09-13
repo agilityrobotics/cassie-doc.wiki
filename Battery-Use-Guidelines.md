@@ -2,7 +2,7 @@
 
 * **DO NOT** plug/unplug battery while either power switch is in the on position.
 * **DO NOT** attempt to power the robot with a discharged battery.
-* **DO NOT** leave battery plugged into robot overnight ro when not in use to prevent over accidental over discharge.
+* **DO NOT** leave battery plugged into robot overnight or when not in use to prevent over accidental over discharge.
 
 # Charger Operation
 
@@ -28,4 +28,4 @@ Battery fires can be extinguished using the same fire extinguisher as for a trad
 In order to prolong your battery life, please refer to the following tips. 
 * Depth of discharge is an important factor in the cycle life of your battery. Repeated deep cycles to 0% will negatively impact the lifetime of your pack, as will repeated shallow cycles to above 90%.
 * Storing your batteries at or below room temperature will limit self discharge and increase cycle life.
-* Your battery will lose ~5% charge in the first 24 hours after charging and another ~5% per month due to self discharge, so exercise caution storing batteries for extended periods. A fully discharged battery that is stored for more than a few days may be unrecoverable.
+* Your battery will lose ~4% charge per day from powering the battery management circuitry, so exercise caution storing batteries for extended periods. A fully discharged battery that is stored for more than a few days, or a fully charged battery stored for more than 4 weeks may be unrecoverable.
