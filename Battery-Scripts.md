@@ -10,6 +10,7 @@ The BMSVoltageChecker script is for checking the state of charge of the battery.
 ⚠ **WARNING**: Absolute minimum cell voltage is 2.5 V. Discharging below this value will damage the cells.  
 
 **Imbalance:** Some level of imbalance will occur during discharge of the pack, but a fully charged pack should have less than 0.25% imbalance.
+
 **State of Charge:** The state of charge estimator is conservative, so at 0% the battery should be charged immediately, but there is no danger of damaging the pack. 
 
 ### [[BMSVoltageChecker.zip|Scripts/BMSVoltageChecker.zip]]
