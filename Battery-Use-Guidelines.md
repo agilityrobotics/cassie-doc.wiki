@@ -29,3 +29,4 @@ In order to prolong your battery life, please refer to the following tips.
 * Depth of discharge is an important factor in the cycle life of your battery. Repeated deep cycles to 0% will negatively impact the lifetime of your pack, as will repeated shallow cycles to above 90%.
 * Storing your batteries at or below room temperature will limit self discharge and increase cycle life.
 * Your battery will lose ~4% charge per day from powering the battery management circuitry, so exercise caution storing batteries for extended periods. A fully discharged battery that is stored for more than a few days, or a fully charged battery stored for more than 4 weeks may be unrecoverable.
+* Leaving the battery plugged into the charger will not keep the battery "topped off." To charge the battery, it must be unplugged and plugged back into the charger.
