@@ -1,8 +1,12 @@
 [[Images/Agility Robotics Logo Icon.png]]
 
-Cassie Manual
+User Manual
 =============
 #### [[Home]]
+
+### [[Preface]]
+* What's Included
+* How to Use This Manual
 
 ### General Robot Information
 * [[Safety]]
