@@ -7,7 +7,7 @@ The BMSVoltageChecker script is for checking the state of charge of the battery.
 ### Nominal Values
 **Voltage:** Cell voltage should always be between ~2.8 V and 4.2 V, for a pack voltage range of 33.6 V to 50.4 V.
 
-> ⚠ **WARNING**: Absolute minimum cell voltage is 2.5 V. Discharging below this value will damage the cells.  
+> ⚠ **CAUTION**: Absolute minimum cell voltage is 2.5 V. Discharging below this value will damage the cells.  
 
 **Imbalance:** Some level of imbalance will occur during discharge of the pack, but a fully charged pack should have less than 0.25% imbalance.
 
