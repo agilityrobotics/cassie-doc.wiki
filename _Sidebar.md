@@ -19,7 +19,7 @@ User Manual
 * Electrical Overview
 
 ### Getting Started
-* What's Included
+* [[What's Included]]
 * Setting Up Development PC
   * Requirements
   * Configuring MATLAB
