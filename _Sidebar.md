@@ -47,17 +47,11 @@ User Manual
 
 ### Maintenance
 * [[Recommended Tools]]
-* Checking Battery Status
-* Updating Battery Firmware
-* Updating Medulla Firmware
-* Updating Medulla ESI
+* [[Checking Battery Status]]
+* [[Updating Battery Firmware]]
+* [[Updating Medulla Firmware]]
+* [[Updating Medulla ESI]]
 
 ### Reference
   * Transportation
-  * Kinematic Model
-
-* [[Update Battery Firmware]]
-* [[Update Medulla Firmware]]
-* [[Update Medulla ESI]]
-* [[Kinematic Model]]
-* [[Battery Scripts]]
+  * [[Kinematic Model]]
