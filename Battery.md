@@ -25,6 +25,7 @@ If a battery begins venting or catches on fire, evacuate the area and call the f
 Battery fires can be extinguished using the same fire extinguisher as for a traditional combustible fire. **DO NOT** use a Class D extinguisher as these are meant to extinguish Lithium metal fires and will not be effective.
 
 # Best Practices
+
 In order to prolong your battery life, please refer to the following tips. 
 * Depth of discharge is an important factor in the cycle life of your battery. Repeated deep cycles to 0% will negatively impact the lifetime of your pack, as will repeated shallow cycles to above 90%.
 * Storing your batteries at or below room temperature will limit self discharge and increase cycle life.
