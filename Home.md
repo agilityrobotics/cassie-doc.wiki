@@ -1,2 +1,2 @@
-Welcome to the Agility Robotics Cassie documentation wiki!
+Welcome to the Agility Robotics Cassie documentation wiki! Use the sidebar to the right or the search bar above for navigation.
 <img src="/agilityrobotics/agility-cassie-doc/wiki/Images/perspective-45fov.png" alt="Cassie" height="900">
