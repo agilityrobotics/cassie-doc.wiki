@@ -23,6 +23,7 @@ User Manual
 * [[Setting Up Development PC]]
   * Requirements
   * Configuring MATLAB
+  * Configuring USB to Ethernet Adapter
   * Installing Software
 * [[Battery]]
   * [Robot Operation](Battery#robot-operation)
