@@ -20,7 +20,7 @@ User Manual
 
 ### Getting Started
 * [[What's Included]]
-* Setting Up Development PC
+* [[Setting Up Development PC]]
   * Requirements
   * Configuring MATLAB
   * Installing Software
