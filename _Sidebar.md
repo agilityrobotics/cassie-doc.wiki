@@ -21,10 +21,10 @@ User Manual
 ### Getting Started
 * [[What's Included]]
 * [[Setting Up Development PC]]
-  * Requirements
-  * Configuring MATLAB
-  * Configuring USB to Ethernet Adapter
-  * Installing Software
+  * [Requirements](Setting Up Development PC#requirements)
+  * [Installing Software](Setting Up Development PC#installing-software
+  * [Configuring MATLAB](Setting Up Development PC#configuring-matlab)
+  * [Configuring USB to Ethernet Adapter](Setting Up Development PC#configuring-usb-to-ethernet-adapter))
 * [[Battery]]
   * [Robot Operation](Battery#robot-operation)
   * [Charger Operation](Battery#charger-operation)
