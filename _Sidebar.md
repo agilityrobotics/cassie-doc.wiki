@@ -22,7 +22,7 @@ User Manual
 * [[What's Included]]
 * [[Setting Up Development PC]]
   * [Requirements](Setting-Up-Development-PC#requirements)
-  * [Installing Software](Setting-Up-Development PC#installing-software)
+  * [Installing Software](Setting-Up-Development-PC#installing-software)
   * [Configuring MATLAB](Setting-Up-Development-PC#configuring-matlab)
   * [Configuring USB to Ethernet Adapter](Setting-Up-Development-PC#configuring-usb-to-ethernet-adapter)
 * [[Battery]]
