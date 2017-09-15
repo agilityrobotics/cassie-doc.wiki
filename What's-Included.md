@@ -7,4 +7,4 @@ When you order a complete robot, you receive two containers. The smaller steel d
 * Crossover Ethernet cable
 * Bag of extra fasteners and hardware
 
-**NOTICE**: The steel drum containing the battery is filled with vermiculite. This non-toxic compound is for safety and will undergo significant expansion when heated helping to contain the battery in the event of a thermal runaway.
+> **NOTICE**: The steel drum containing the battery is filled with vermiculite. This non-toxic compound is for safety and will undergo significant expansion when heated helping to contain the battery in the event of a thermal runaway.
