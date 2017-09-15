@@ -24,17 +24,16 @@ User Manual
   * Requirements
   * Configuring MATLAB
   * Installing Software
-* Battery
-  * Introduction
-  * Robot Operation
-  * Charger Operation
-  * Battery Damage Guidelines
-  * Best Practices
-* Radio
-  * Introduction
-  * Usage
-  * Input Configuration
-  * How to Calibrate
+* [[Battery]]
+  * [Robot Operation](Battery#robot-operation)
+  * [Charger Operation](Battery#charger-operation)
+  * [Battery Damage Guidelines](Battery#battery-damage-guidelines)
+  * [Best Practices](Battery#best-practices)
+* [[Radio]]
+  * [Introduction](Radio#introduction)
+  * [Usage](Radio#usage)
+  * [Input Configuration](Radio#input-configuration)
+  * [How to Calibrate](Radio#how-to-calibrate)
 * Robot Operation
   * Calibration Procedure
   * Startup Procedure
@@ -43,26 +42,20 @@ User Manual
   * Shutdown Procedure
 
 ### Software
-  * Creating Standalone Application
-  * Getting and Processing Log Data
+* Creating Standalone Application
+* Getting and Processing Log Data
 
 ### Maintenance
-  * Recommended Tools
-  * Checking Battery Status
-  * Updating Battery Firmware
-  * Updating Medulla Firmware
-  * Updating Medulla ESI
+* [[Recommended Tools]]
+* Checking Battery Status
+* Updating Battery Firmware
+* Updating Medulla Firmware
+* Updating Medulla ESI
 
 ### Reference
   * Transportation
   * Kinematic Model
 
-
-
-* [[Safety]]
-* [[Radio Controller]]
-* [[Tool List]]
-* [[Battery Use Guidelines]]
 * [[Update Battery Firmware]]
 * [[Update Medulla Firmware]]
 * [[Update Medulla ESI]]
