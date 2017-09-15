@@ -14,8 +14,6 @@ The following table defines the safety symbols and danger levels used throughout
 | ⚠**CAUTION** | Indicates a hazardous situation that, if not avoided, could result in minor or moderate injury. |
 | **NOTICE** | Indicates information considered important but not hazard related. |
 
-> ⚠ **WARNING**: TO REDUCE THE RISK OF INJURY OR DAMAGE, READ THE FOLLOWING SAFETY PRECAUTIONS AND FOLLOW AT ALL TIMES WHEN TRANSPORTING, STORING, USING, OR MAINTAINING YOUR CASSIE ROBOT.
-
 # General Precautions
 > ⚠ **WARNING**: Untrained personnel or children should never control the robot or be in the robot's workspace when it is powered on. ***The workspace of Cassie includes the entire kinematic space of the robot as well as any area that the robot may have access to during operation, including areas that may be accessed as a result of uncommanded or anomalous movement***. A safe exclusion zone that includes the entire workspace of Cassie should be maintained at all times when the robot has the battery installed or is in use.
 
