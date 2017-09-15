@@ -1,4 +1,4 @@
-Below is a list of all recommended tools for maintaining a Cassie robot.
+Below is a list of all recommended tools for maintaining and repairing a Cassie robot.
 
 # Mechanical
 * Metric and standard hex key sets.
@@ -19,7 +19,7 @@ There are four main types of electrical connections made in Cassie, each with th
   * [Pre-Crimped Wires](https://www.digikey.com/products/en/cable-assemblies/jumper-wires-pre-crimped-leads/453?k=picoblade&k=&pkeyword=picoblade&pv317=7&FV=ffe001c5&mnonly=0&ColumnSort=0&page=1&stock=1&quantity=0&ptm=0&fid=0&pageSize=500)
 
 | # of contacts | # of housings used in Cassie |
-| ------------- | ---------------------------- |
+| --- | --- |
 | 2 | 31 |
 | 3 | 4 |
 | 4 | 20 |
