@@ -5,15 +5,14 @@ User Manual
 ### [[Home]]
 
 ### [[Safety]]
-* [Introduction](Safety#Introduction)
-* Introduction
-* Limitation of Liability
-* Warning Symbols in this Manual
-* General Precautions
-* Mechanical Precautions
-* Maintenance Precautions
-* Research and Devlopement Precautions
-* Battery Safety
+* [Introduction](Safety#introduction)
+* [Limitation of Liability]
+* [Warning Symbols in this Manual]
+* [General Precautions]
+* [Mechanical Precautions]
+* [Maintenance Precautions]
+* [Research and Development Precautions]
+* [Battery Safety](Safety#battery-safety)
 
 ### System Overview
 * Mechanical Overview
