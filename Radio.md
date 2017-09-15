@@ -1,8 +1,10 @@
+# Introduction
+
 The radio included with Cassie is the Taranis x9d plus. Information and user’s manual can be found on the [FrSKY](https://www.frsky-rc.com/taranis-x9d-plus-2/) website.
 
 ⚠ **WARNING**: The radio is shipped with all the correct firmware and settings to work with Cassie, so manually upgrading the firmware or changing the settings without instructions from an Agility Robotics Engineer could result in loss of functionality.
 
-# USAGE
+# Usage
 
 When the radio is powered on, you should see the screen below appear after the Agility Robotics splash screen.
 
@@ -26,7 +28,7 @@ If the **PAGE** button is pressed (not held) while on the basic Cassie status pa
 
 [[Images/Radio-secondary-telemetry.jpg]]
 
-# INPUT CONFIGURATION
+# Input Configuration
 
 The functions of each switch and joystick can be customized in the customer’s program. The value of each of the radio’s channels can be accessed as a 16 element array returned by *outputs.getRadioChannels()*, or individually by *outputs.getRadioChannel(channel)*. The relationship between the radio channels and the physical switches is summarized in the table below.
 
@@ -56,7 +58,7 @@ There are some useful screens on the radio for monitoring switch inputs. These c
 
 The channels monitor screen is particularly useful for checking the neutral position of each input and determining if re-calibration is necessary.
 
-# CALIBRATION
+# How to Calibrate
 
 Occasionally the potentiometers that measure the location of each of the joysticks and sliders might drift, resulting in a slight offset in the inputs, even if the physical switch is in its neutral position. This can be fixed by re-calibrating the radio. From the starting screen (turn the radio off and on again, or hold the **EXIT** button), hold the **MENU** button for ~1 second. This will take to the following screen:
 
