@@ -9,9 +9,9 @@ The following table defines the safety symbols and danger levels used throughout
 
 | Symbol | Meaning |
 | --- | --- |
-| ⚠ **DANGER** | Indicates a hazardous situation that, if not avoided, will result in death or serious injury. |
-| ⚠ **WARNING** | Indicates a hazardous situation that, if not avoided, could result in death or serious injury. |
-| ⚠ **CAUTION** | Indicates a hazardous situation that, if not avoided, could result in minor or moderate injury. |
+| ⚠**DANGER** | Indicates a hazardous situation that, if not avoided, will result in death or serious injury. |
+| ⚠**WARNING** | Indicates a hazardous situation that, if not avoided, could result in death or serious injury. |
+| ⚠**CAUTION** | Indicates a hazardous situation that, if not avoided, could result in minor or moderate injury. |
 | **NOTICE** | Indicates information considered important but not hazard related. |
 
 ⚠ **WARNING**: TO REDUCE THE RISK OF INJURY OR DAMAGE, READ THE FOLLOWING SAFETY PRECAUTIONS AND FOLLOW AT ALL TIMES WHEN TRANSPORTING, STORING, USING, OR MAINTAINING YOUR CASSIE ROBOT.
