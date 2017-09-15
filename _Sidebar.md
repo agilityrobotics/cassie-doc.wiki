@@ -6,12 +6,12 @@ User Manual
 
 ### [[Safety]]
 * [Introduction](Safety#introduction)
-* [Limitation of Liability]
-* [Warning Symbols in this Manual]
-* [General Precautions]
-* [Mechanical Precautions]
-* [Maintenance Precautions]
-* [Research and Development Precautions]
+* [Limitation of Liability](Safety#limitation-of-liability)
+* [Warning Symbols in this Manual](Safety#warning-symbols-in-this-manual)
+* [General Precautions](Safety#general-precautions)
+* [Mechanical Precautions](Safety#mechanical-precautions)
+* [Maintenance Precautions](Safety#maintenance-precautions)
+* [Research and Development Precautions](Safety#research-and-development-precautions)
 * [Battery Safety](Safety#battery-safety)
 
 ### System Overview
