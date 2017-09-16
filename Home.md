@@ -7,4 +7,4 @@ Use the sidebar to the right for the main navigation and browsing through the di
 # Safety Notice
 > ⚠ **WARNING**: To reduce risk of injury or damage, make sure you have read and understand the safety section. Make sure to follow the listed safety precautions at all times.
 
-<img src="/agilityrobotics/agility-cassie-doc/wiki/Images/perspective-45fov.png" alt="Cassie" height="900">
+[[Images/Cassie Crouched Render.png]]
