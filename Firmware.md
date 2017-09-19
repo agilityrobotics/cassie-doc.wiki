@@ -1,4 +1,4 @@
-This page details instructions for updating firmware for the two types of embedded processors on Cassie: the ATTiny in the Battery Management System, and the ATUC3C in the Pelvis and Leg Medullas. The most recent firmware files can be found in each section. Click the links below to jump to each section:  
+This page details instructions for updating firmware for the two types of embedded processors on Cassie: the ATTiny in the Battery Management System, and the AT32UC3C in the Pelvis and Leg Medullas. The most recent firmware files can be found in each section. Click the links below to jump to each section:  
 **[Battery Management System](Firmware#updating-battery-firmware)**  
 **[Medulla Firmware](Firmware#updating-medulla-firmware)**  
 **[Medulla ESI](Firmware#updating-medulla-esi)**  
