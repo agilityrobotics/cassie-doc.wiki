@@ -9,7 +9,7 @@ This page details instructions for updating firmware for the two types of embedd
 
 Battery firmware files have ".elf" extensions and are flashed onto the microcontroller using [Atmel Studio](http://www.atmel.com/microsite/atmel-studio/) and the [Atmel-ICE programmer](https://www.digikey.com/product-detail/en/microchip-technology/ATATMEL-ICE/ATATMEL-ICE-ND/4753379). The IDC flat cable with 10-pin 50-mil connector and 6-pin 100-mil connector will be used to connect to the battery.
 
-<img src="../wiki/Images/Battery Cable.jpg" width="200" height="200" />
+<img src="../wiki/Images/Battery Cable.jpg" width="3049" height="501" />
 
 > ⚠ **WARNING**: Shock Hazard: This process requires the battery's electronics cover to be removed. With the battery electronics exposed, ***EXTREME CAUTION*** should be exercised to prevent foreign objects from entering the pack.
 
@@ -19,7 +19,7 @@ Battery firmware files have ".elf" extensions and are flashed onto the microcont
 * "Wake up" the microcontroller by plugging in the charger’s data cable. **DO NOT** connect the battery's power terminals.
 * Plug the IDC flat cable into the AVR port on the Atmel-ICE using the 10-pin connector at the end of the cable and plug the 6-pin connector into target battery's ISP header with the nub facing away from the battery terminals.
 
-[[Images/Battery ISP.jpg]]
+<img src="../wiki/Images/Battery ISP.jpg" width="2442" height="1777" />
 
 * Connect the Atmel-ICE to your computer via USB.
 * Open Atmel Studio and navigate to **Tools -> Device Programming**.
@@ -36,7 +36,7 @@ Battery firmware files have ".elf" extensions and are flashed onto the microcont
 
 Medulla firmware files have ".elf" extensions and are flashed onto the microcontroller using [Atmel Studio](http://www.atmel.com/microsite/atmel-studio/) and the [Atmel-ICE programmer](https://www.digikey.com/product-detail/en/microchip-technology/ATATMEL-ICE/ATATMEL-ICE-ND/4753379). The 50-mil 10-pin mini squid cable will need to have a Molex Picoblade 8-pin connector crimped onto it in order to connect to a Medulla.
 
-[[Images/Medulla JTAG Pinout.png]]
+<img src="../wiki/Images/Medulla JTAG Pinout.jpg" width="129" height="298" />
 
 Once the programming cable is made you can begin the following procedure:
 * Plug the Picoblade cable into the AVR port on the Atmel-ICE and the target Medulla's JTAG port located near the RJ45 connector.
