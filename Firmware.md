@@ -19,7 +19,7 @@ Battery firmware files have ".elf" extensions and are flashed onto the microcont
 * "Wake up" the microcontroller by plugging in the charger’s data cable. **DO NOT** connect the battery's power terminals.
 * Plug the IDC flat cable into the AVR port on the Atmel-ICE using the 10-pin connector at the end of the cable and plug the 6-pin connector into target battery's ISP header with the nub facing away from the battery terminals.
 
-[[Images/Battery ISP]]
+[[Images/Battery ISP.jpg]]
 
 * Connect the Atmel-ICE to your computer via USB.
 * Open Atmel Studio and navigate to **Tools -> Device Programming**.
