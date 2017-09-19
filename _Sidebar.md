@@ -51,7 +51,7 @@ User Manual
 * [[Firmware]]
   * [Updating Battery Firmware](Firmware#updating-battery-firmware)
   * [Updating Medulla Firmware](Firmware#updating-medulla-firmware)
-  * [Updating Medulla ESI](Firmware#updating-medulla-ESI)
+  * [Updating Medulla ESI](Firmware#updating-medulla-esi)
 
 ### Troubleshooting
 * [[Checking Battery Health]]
