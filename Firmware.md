@@ -36,7 +36,7 @@ Battery firmware files have ".elf" extensions and are flashed onto the microcont
 
 Medulla firmware files have ".elf" extensions and are flashed onto the microcontroller using [Atmel Studio](http://www.atmel.com/microsite/atmel-studio/) and the [Atmel-ICE programmer](https://www.digikey.com/product-detail/en/microchip-technology/ATATMEL-ICE/ATATMEL-ICE-ND/4753379). The 50-mil 10-pin mini squid cable will need to have a Molex Picoblade 8-pin connector crimped onto it in order to connect to a Medulla.
 
-<img src="../wiki/Images/Medulla JTAG Pinout.jpg" width="129" height="298" />
+<img src="../wiki/Images/Medulla JTAG Pinout.png" width="129" height="298" />
 
 Once the programming cable is made you can begin the following procedure:
 * Plug the Picoblade cable into the AVR port on the Atmel-ICE and the target Medulla's JTAG port located near the RJ45 connector.
