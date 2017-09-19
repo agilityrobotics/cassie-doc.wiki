@@ -31,6 +31,8 @@ Battery firmware files have ".elf" extensions and are flashed onto the microcont
   * Click **Program** and check that the flash is successfully programmed and verified.  
 
 # Updating Medulla Firmware  
+  
+**[Latest Medulla Firmware](../raw/master/Firmware/Medulla.elf)**  
 
 Medulla firmware files have ".elf" extensions and are flashed onto the microcontroller using [Atmel Studio](http://www.atmel.com/microsite/atmel-studio/) and the [Atmel-ICE programmer](https://www.digikey.com/product-detail/en/microchip-technology/ATATMEL-ICE/ATATMEL-ICE-ND/4753379). The 50-mil 10-pin mini squid cable will need to have a Molex Picoblade 8-pin connector crimped onto it in order to connect to a Medulla.
 
@@ -51,6 +53,9 @@ Once the programming cable is made you can begin the following procedure:
   * Hit **Program** and check that the flash is successfully programmed and verified.  
 
 # Updating Medulla ESI  
+  
+**[Latest Pelvis Medulla ESI](../raw/master/Firmware/Medulla_pelvis.bin)**  
+**[Latest Leg Medulla ESI](../raw/master/Firmware/Medulla_leg.bin)**  
 
 ESI files have ".bin" extensions and are uploaded to the Medulla using the [ET9000 EtherCAT Configurator](https://www.beckhoff.com/english.asp?ethercat/et9000.htm) software.
 
