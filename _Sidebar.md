@@ -48,10 +48,10 @@ User Manual
 
 ### Maintenance
 * [[Recommended Tools]]
-* Firmware
-  * [[Updating Battery Firmware]]
-  * [[Updating Medulla Firmware]]
-  * [[Updating Medulla ESI]]
+* [[Firmware]]
+  * [Updating Battery Firmware](Firmware#updating-battery-firmware)
+  * [Updating Medulla Firmware](Firmware#updating-medulla-firmware)
+  * [Updating Medulla ESI](Firmware#updating-medulla-firmware)
 
 ### Troubleshooting
 * [[Checking Battery Health]]
