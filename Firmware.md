@@ -4,6 +4,9 @@ This page details instructions for updating firmware for the two types of embedd
 **[Medulla ESI](Firmware#updating-medulla-esi)**  
 
 # Updating Battery Firmware  
+  
+**[Latest Battery Firmware](../raw/master/Firmware/bms.elf)**  
+
 Battery firmware files have ".elf" extensions and are flashed onto the microcontroller using [Atmel Studio](http://www.atmel.com/microsite/atmel-studio/) and the [Atmel-ICE programmer](https://www.digikey.com/product-detail/en/microchip-technology/ATATMEL-ICE/ATATMEL-ICE-ND/4753379). The IDC flat cable with 10-pin 50-mil connector and 6-pin 100-mil connector will be used to connect to the battery.
 
 [[Images/Battery Cable.jpg]]
