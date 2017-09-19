@@ -61,7 +61,7 @@ ESI files have ".bin" extensions and are uploaded to the Medulla using the [ET90
 
 * Unplug the Pelvis Medulla from the Jetway Target PC (indicated below by the red arrow).
 
-<img src="../wiki/Images/Pelvis Medulla.jpg" width="200" height="200" />
+<img src="../wiki/Images/Pelvis Medulla.JPG" width="200" height="200" />
 
 * Connect the now available RJ45 port on the Pelvis Medulla to your computer.
 * Turn robot logic power on.
