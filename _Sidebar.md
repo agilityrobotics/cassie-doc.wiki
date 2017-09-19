@@ -49,9 +49,9 @@ User Manual
 ### Maintenance
 * [[Recommended Tools]]
 * [[Firmware]]
-  * [Updating Battery Firmware](Firmware#updating-battery-firmware)
-  * [Updating Medulla Firmware](Firmware#updating-medulla-firmware)
-  * [Updating Medulla ESI](Firmware#updating-medulla-esi)
+  * [Updating Battery Firmware](https://github.com/agilityrobotics/agility-cassie-doc/wiki/Firmware#updating-battery-firmware)
+  * [Updating Medulla Firmware](https://github.com/agilityrobotics/agility-cassie-doc/wiki/Firmware#updating-medulla-firmware)
+  * [Updating Medulla ESI](https://github.com/agilityrobotics/agility-cassie-doc/wiki/Firmware#updating-medulla-esi)
 
 ### Troubleshooting
 * [[Checking Battery Health]]
