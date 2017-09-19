@@ -1,7 +1,7 @@
 This page details instructions for updating firmware for the two types of embedded processors on Cassie: the ATTiny in the Battery Management System, and the ATUC3C in the Pelvis and Leg Medullas. The most recent firmware files can be found in each section. Click the links below to jump to each section:  
-**[Battery Management System][Firmware#Updating-Battery-Firmware]**  
-**[Medulla Firmware][Firmware#Updating-Medulla-Firmware]**  
-**[Medulla ESI][Firmware#Updating-Medulla-ESI]**  
+**[Battery Management System](Firmware#Updating-Battery-Firmware)**  
+**[Medulla Firmware](Firmware#Updating-Medulla-Firmware)**  
+**[Medulla ESI](Firmware#Updating-Medulla-ESI)**  
 
 # Updating Battery Firmware  
 Battery firmware files have ".elf" extensions and are flashed onto the microcontroller using [Atmel Studio](http://www.atmel.com/microsite/atmel-studio/) and the [Atmel-ICE programmer](https://www.digikey.com/product-detail/en/microchip-technology/ATATMEL-ICE/ATATMEL-ICE-ND/4753379). The IDC flat cable with 10-pin 50-mil connector and 6-pin 100-mil connector will be used to connect to the battery.
