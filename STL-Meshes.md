@@ -16,7 +16,7 @@
 ## STL Meshes  
 
 [Pelvis](https://github.com/agilityrobotics/agility-cassie-doc/raw/master/STL-Models/pelvis.stl)  
-[Yaw](../STL-Models/yaw.stl)  
+[Yaw](../raw/master/STL-Models/yaw.stl)  
 [Hip](STL-Models/hip.stl)  
 [Thigh](STL Models/thigh.stl)  
 [Knee](STL Models/knee-output.stl)  
