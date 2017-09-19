@@ -15,16 +15,16 @@
   
 ## STL Meshes  
 
-[[Pelvis|/STL Models/pelvis.stl]]  
-[[Yaw|/STL Models/yaw.stl]]  
-[[Hip|/STL Models/hip.stl]]  
-[[Thigh|/STL Models/thigh.stl]]  
-[[Knee|/STL Models/knee-output.stl]]  
-[[Shin|/STL Models/shin-bone.stl]]  
-[[Tarsus|/STL Models/tarsus.stl]]  
-[[Toe Output Crank|/STL Models/toe-output-crank.stl]]  
-[[Toe|/STL Models/toe.stl]]  
-[[Knee Spring|/STL Models/knee-spring.stl]]  
-[[Heel Spring|/STL Models/heel-spring.stl]]  
-[[Plantar Rod|/STL Models/plantar-rod.stl]]  
-[[Achilles Rod|/STL Models/achilles-rod.stl]]  
+[Pelvis](STL-Models/pelvis.stl)  
+[Yaw](STL-Models/yaw.stl)  
+[Hip](STL-Models/hip.stl)  
+[Thigh](STL Models/thigh.stl]]  
+[[Knee|/STL Models/knee-output.stl)  
+[Shin](STL Models/shin-bone.stl)  
+[Tarsus](STL Models/tarsus.stl)  
+[Toe Output Crank](STL Models/toe-output-crank.stl)  
+[Toe](STL Models/toe.stl)  
+[Knee Spring](STL Models/knee-spring.stl)  
+[Heel Spring](STL Models/heel-spring.stl)  
+[Plantar Rod](STL Models/plantar-rod.stl)  
+[Achilles Rod](STL Models/achilles-rod.stl)  
