@@ -5,14 +5,14 @@ User Manual
 ### [[Home]]
 
 ### [[Safety]]
-* [Introduction](Safety#introduction)
-* [Limitation of Liability](Safety#limitation-of-liability)
-* [Warning Symbols in this Manual](Safety#warning-symbols-in-this-manual)
-* [General Precautions](Safety#general-precautions)
-* [Mechanical Precautions](Safety#mechanical-precautions)
-* [Maintenance Precautions](Safety#maintenance-precautions)
-* [Research and Development Precautions](Safety#research-and-development-precautions)
-* [Battery Safety](Safety#battery-safety)
+* [Introduction](Safety#user-content-introduction)
+* [Limitation of Liability](Safety#user-content-limitation-of-liability)
+* [Warning Symbols in this Manual](Safety#user-content-warning-symbols-in-this-manual)
+* [General Precautions](Safety#user-content-general-precautions)
+* [Mechanical Precautions](Safety#user-content-mechanical-precautions)
+* [Maintenance Precautions](Safety#user-content-maintenance-precautions)
+* [Research and Development Precautions](Safety#user-content-research-and-development-precautions)
+* [Battery Safety](Safety#user-content-battery-safety)
 
 ### System Overview
 * Mechanical Overview
@@ -21,20 +21,20 @@ User Manual
 ### Getting Started
 * [[What's Included]]
 * [[Setting Up Development PC]]
-  * [Requirements](Setting-Up-Development-PC#requirements)
-  * [Installing Software](Setting-Up-Development-PC#installing-software)
-  * [Configuring MATLAB](Setting-Up-Development-PC#configuring-matlab)
-  * [Configuring USB to Ethernet Adapter](Setting-Up-Development-PC#configuring-usb-to-ethernet-adapter)
+  * [Requirements](Setting-Up-Development-PC#user-content-requirements)
+  * [Installing Software](Setting-Up-Development-PC#user-content-installing-software)
+  * [Configuring MATLAB](Setting-Up-Development-PC#user-content-configuring-matlab)
+  * [Configuring USB to Ethernet Adapter](Setting-Up-Development-PC#user-content-configuring-usb-to-ethernet-adapter)
 * [[Battery]]
-  * [Robot Operation](Battery#robot-operation)
-  * [Charger Operation](Battery#charger-operation)
-  * [Battery Damage Guidelines](Battery#battery-damage-guidelines)
-  * [Best Practices](Battery#best-practices)
+  * [Robot Operation](Battery#user-content-robot-operation)
+  * [Charger Operation](Battery#user-content-charger-operation)
+  * [Battery Damage Guidelines](Battery#user-content-battery-damage-guidelines)
+  * [Best Practices](Battery#user-content-best-practices)
 * [[Radio]]
-  * [Introduction](Radio#introduction)
+  * [Introduction](Radio#user-content-introduction)
   * [Usage](Radio#user-content-usage)
-  * [Input Configuration](Radio#input-configuration)
-  * [How to Calibrate](Radio#how-to-calibrate)
+  * [Input Configuration](Radio#user-content-input-configuration)
+  * [How to Calibrate](Radio#user-content-how-to-calibrate)
 * Robot Operation
   * Calibration Procedure
   * Startup Procedure
