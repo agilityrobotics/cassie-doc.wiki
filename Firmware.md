@@ -88,8 +88,5 @@ ESI files have ".bin" extensions and are uploaded to the Medulla using the [ET90
   * Navigate to the **EtherCAT** window, and open the **Advanced Settings...**.
   * Expand the **ESC Access** list.
   * Expand the **E2PROM** list and select **Hex Editor**.
-
-<img src="../wiki/Images/Hex Editor.png" width="641" height="482" />
-
 * Click **Read from File...** and navigate to the ESI file you would like to write to the slave.
 * After confirming the EEPROM has been written, the changes will take effect after resetting the robot logic power.
