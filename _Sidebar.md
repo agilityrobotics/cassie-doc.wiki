@@ -1,4 +1,4 @@
-<img src="./wiki/Images/Agility Robotics Logo Icon.png" width="208" height="239" />
+<img src="https://github.com/agilityrobotics/agility-cassie-doc/wiki/Images/Agility Robotics Logo Icon.png" width="208" height="239" />
 
 User Manual
 =============
