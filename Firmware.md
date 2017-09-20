@@ -13,8 +13,7 @@ In all cases, make sure you have read and understood all the steps before procee
 
 Battery firmware files have ".elf" extensions and are flashed onto the microcontroller using [Atmel Studio](http://www.atmel.com/microsite/atmel-studio/) and the [Atmel-ICE programmer](https://www.digikey.com/product-detail/en/microchip-technology/ATATMEL-ICE/ATATMEL-ICE-ND/4753379). The IDC flat cable with 10-pin 50-mil connector and 6-pin 100-mil connector will be used to connect to the battery.
 
-[[Images/Battery Cable.jpg]]
-<img src="../wiki/Images/Battery Cable.jpg" width="200" height="200" />
+<img src="../wiki/Images/Battery Cable.jpg" width="700" height="115" />
 
 > ⚠ **WARNING**: Shock Hazard: This process requires the battery's electronics cover to be removed. With the battery electronics exposed, ***EXTREME CAUTION*** should be exercised to prevent foreign objects from entering the pack.
 
@@ -24,8 +23,7 @@ Battery firmware files have ".elf" extensions and are flashed onto the microcont
 * "Wake up" the microcontroller by plugging in the charger’s data cable. **DO NOT** connect the battery's power terminals.
 * Plug the IDC flat cable into the AVR port on the Atmel-ICE using the 10-pin connector at the end of the cable and plug the 6-pin connector into target battery's ISP header with the nub facing away from the battery terminals.
 
-[[Images/Battery ISP.jpg]]
-<img src="../wiki/Images/Battery ISP.jpg" width="200" height="200" />
+<img src="../wiki/Images/Battery ISP.jpg" width="700" height="509" />
 
 * Connect the Atmel-ICE to your computer via USB.
 * Open Atmel Studio and navigate to **Tools -> Device Programming**.
@@ -47,8 +45,7 @@ Medulla firmware files have ".elf" extensions and are flashed onto the microcont
 Once the programming cable is made you can begin the following procedure:
 * Plug the Picoblade cable into the AVR port on the Atmel-ICE and the target Medulla's JTAG port located near the RJ45 connector.
 
-[[Images/Medulla JTAG.jpg]]
-<img src="../wiki/Images/Medulla JTAG.jpg" width="200" height="200" />
+<img src="../wiki/Images/Medulla JTAG.jpg" width="700" height="362" />
 
 * Connect the Atmel-ICE to your computer via USB and apply power to the Medulla.
 * Open Atmel Studio and navigate to **Tools -> Device Programming**.
@@ -68,8 +65,7 @@ ESI files have ".bin" extensions and are uploaded to the Medulla using the [ET90
 
 * Unplug the Pelvis Medulla from the Jetway Target PC (indicated below by the red arrow).
 
-[[Images/Pelvis Medulla.JPG]]
-<img src="../wiki/Images/Pelvis Medulla.JPG" width="200" height="200" />
+<img src="../wiki/Images/Pelvis Medulla.JPG" width="700" height="933" />
 
 * Connect the now available RJ45 port on the Pelvis Medulla to your computer.
 * Turn robot logic power on.
