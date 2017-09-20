@@ -32,7 +32,7 @@ User Manual
   * [Best Practices](Battery#best-practices)
 * [[Radio]]
   * [Introduction](Radio#introduction)
-  * [Usage](Radio#usage)
+  * [Usage](Radio#user-content-usage)
   * [Input Configuration](Radio#input-configuration)
   * [How to Calibrate](Radio#how-to-calibrate)
 * Robot Operation
