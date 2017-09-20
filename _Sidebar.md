@@ -49,9 +49,9 @@ User Manual
 ### Maintenance
 * [[Recommended Tools]]
 * [[Firmware]]
-  * [Updating Battery Firmware](Firmware#updating-battery-firmware)
-  * [Updating Medulla Firmware](Firmware#updating-medulla-firmware)
-  * [Updating Medulla ESI](Firmware#updating-medulla-esi)
+  * [Updating Battery Firmware](Firmware#user-content-updating-battery-firmware)
+  * [Updating Medulla Firmware](Firmware#user-content-updating-medulla-firmware)
+  * [Updating Medulla ESI](Firmware#user-content-updating-medulla-esi)
 
 ### Troubleshooting
 * [[Checking Battery Health]]
