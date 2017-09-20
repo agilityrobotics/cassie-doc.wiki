@@ -1,7 +1,11 @@
-This page details instructions for updating firmware for the two types of embedded processors on Cassie: the ATTiny in the Battery Management System, and the AT32UC3C in the Pelvis and Leg Medullas. The most recent firmware files can be found in each section. Click the links below to jump to each section:  
-**[Battery Management System](Firmware#updating-battery-firmware)**  
-**[Medulla Firmware](Firmware#updating-medulla-firmware)**  
-**[Medulla ESI](Firmware#updating-medulla-esi)**  
+This page contains instructions for updating firmware for the two types of embedded processors on Cassie.
+
+* The ATTiny used in the Battery Management System
+* The AT32UC3C used in the Pelvis and Leg Medullas
+
+In all cases, make sure you have read and understood all the steps before proceeding.
+
+> ⚠ **CAUTION**: Only update firmware if told to do so by a Agility Robotics representative. 
 
 # Updating Battery Firmware  
   
