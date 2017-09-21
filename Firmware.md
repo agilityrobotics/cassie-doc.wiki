@@ -38,7 +38,7 @@ Battery firmware files have ".elf" extensions and are flashed onto the microcont
   
 **[Latest Medulla Firmware](../raw/master/Firmware/Medulla.elf)**  
 
-Medulla firmware files have ".elf" extensions and are flashed onto the microcontroller using [Atmel Studio](http://www.atmel.com/microsite/atmel-studio/) and the [Atmel-ICE programmer](https://www.digikey.com/product-detail/en/microchip-technology/ATATMEL-ICE/ATATMEL-ICE-ND/4753379). The 50-mil 10-pin mini squid cable will need to have a Molex Picoblade 8-pin connector crimped onto it in order to connect to a Medulla.
+Medulla firmware files have ".elf" extensions and are flashed onto the microcontroller using [Atmel Studio](http://www.atmel.com/microsite/atmel-studio/) and the [Atmel-ICE programmer](https://www.digikey.com/product-detail/en/microchip-technology/ATATMEL-ICE/ATATMEL-ICE-ND/4753379). The 50-mil 10-pin mini squid cable will need to have a Molex Picoblade 8-pin connector crimped onto it in order to connect to a Medulla. Attach the numbered wires to the Picoblade housing as shown below.
 
 <img src="../wiki/Images/Medulla JTAG Pinout.png" width="129" height="298" />
 
