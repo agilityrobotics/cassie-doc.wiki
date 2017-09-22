@@ -1,5 +1,5 @@
 # Installation
-The scripts are stored as .zip files containing the .exe and all other required files for the script to run. Extract all of the files and run the .exe file to execute the script.
+The scripts are stored as .zip files containing the .exe and all other required files for the script to run. Extract all of the files and run the .exe file in place to execute the script.
 
 > **Download Link**: [BMSVoltageChecker.zip](../raw/master/Scripts/BMSVoltageChecker.zip)
 
