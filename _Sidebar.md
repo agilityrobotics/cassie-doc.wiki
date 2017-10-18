@@ -43,7 +43,7 @@ User Manual
   * Shutdown Procedure
 
 ### Software
-* Creating Standalone Application
+* [[Creating Standalone Application]]
 * Getting and Processing Log Data
 
 ### Maintenance
