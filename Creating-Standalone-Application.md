@@ -9,7 +9,7 @@ The process of compiling a Simulink model to run as a standalone application on 
   * Create bootable disk using FreeDOS
 * Select Stand Alone mode for the boot configuration in the Simulink Real-Time Explorer for the CassieV3 target (make sure to save the change)
 * Build the model that will be loaded onto Cassie (for example, model.slx)
-* After the build completes, copy all files (listed below) in the model_slrt_emb folder to the flash drive (this folder can be found in the directory where the generated code is saved)
+* After the build completes, copy all files in the model_slrt_emb folder (listed below) to the flash drive (this folder can be found in the directory where the generated code is saved)
   * autoexec.bat
   * xpcboot.com
   * model.rtb
