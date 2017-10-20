@@ -1,5 +1,5 @@
 # Installation
-The scripts are stored as .zip files containing the .exe and all other required files for the script to run. Extract all of the files and run the .exe file in place to execute the script.
+The scripts are stored as .zip files containing the .exe and all other required files for the script to run. Extract all of the files and run the .exe file in place to execute the script. You may get a notification stating that Windows is protecting your PC by not allowing the script to run, but clicking *"more info"* presents the option to *"Run anyway"*.
 
 > **Download Link**: [BMSStatusChecker.zip](../raw/master/Scripts/BMSStatusChecker.zip)
 
