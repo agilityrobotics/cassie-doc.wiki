@@ -45,7 +45,7 @@ Each variable in the log file is a column of the array, and the last column in t
 The signals which comprise each log file are listed below, in order. The number in brackets is the size of the signal in columns. 
 
 #### message.dat
-* Status messages[4]
+* Status messages[4]  
 Status message enumeration is defined in the documentation for CassieState. Type ```doc CassieState``` in the command prompt
 
 #### energy.dat
