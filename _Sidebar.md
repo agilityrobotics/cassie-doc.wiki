@@ -44,7 +44,8 @@ User Manual
 
 ### Software
 * [[Creating Standalone Application]]
-* Getting and Processing Log Data
+* [[Getting and Processing Log Data]]
+  *  [Creating a Blank SLRT USB](Getting-and-Processing-Log-Data#user-content-creating-a-blank-slrt-usb)
 
 ### Maintenance
 * [[Recommended Tools]]
