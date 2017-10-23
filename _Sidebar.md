@@ -46,6 +46,8 @@ User Manual
 * [[Creating Standalone Application]]
 * [[Getting and Processing Log Data]]
   *  [Creating a Blank SLRT USB](Getting-and-Processing-Log-Data#user-content-creating-a-blank-slrt-usb)
+  *  [Copying Files From Target Computer](Getting-and-Processing-Log-Data#user-content-copying-files-from-target-computer)
+  *  [Processing Log Data](Getting-and-Processing-Log-Data#user-content-processing-log-data)
 
 ### Maintenance
 * [[Recommended Tools]]
