@@ -11,12 +11,12 @@ The front shell protects the battery, and is attached to the pelvis by three spr
 # Shoulder Shells
 <img src="../wiki/Images/ShoulderShells.png" width="430" height="283" />
 
-The shoulder shells protect the abduction and yaw gimbal assemblies, and are attached to the pelvis by 4 button head screws each (8 total), as indicated in the picture above. The shells are not symmetric, but they will only fit on the robot in the correct configuration, so it is impossible to install them backwards.
+The shoulder shells protect the abduction and yaw gimbal assemblies, and are attached to the pelvis by four M6x8 button head screws each (8 total), as indicated in the picture above. The shells are not symmetric, but they will only fit on the robot in the correct configuration, so it is impossible to install them backwards.
 
 # Rear Shell
 <img src="../wiki/Images/RearShell.png" width="250" height="466" />
 
-The rear shell protects Cassie's core processing and power distribution electronics, and is attached to the pelvis by 4 button head screws as indicated in the picture above. There should be no reason during normal operation to access these electronics, so the shell should remain in place at all times. If a troubleshooting procedure calls for removal of the rear shell, when replacing it **make sure that no wires are pinched between the shell and housing.**
+The rear shell protects Cassie's core processing and power distribution electronics, and is attached to the pelvis by four M4x12 button head screws as indicated in the picture above. There should be no reason during normal operation to access these electronics, so the shell should remain in place at all times. If a troubleshooting procedure calls for removal of the rear shell, when replacing it **make sure that no wires are pinched between the shell and housing.**
 
 # Thigh Shells
 <img src="../wiki/Images/ThighShell.png" width="250" height="349" />
