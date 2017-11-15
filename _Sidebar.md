@@ -35,8 +35,8 @@ User Manual
   * [Usage](Radio#user-content-usage)
   * [Input Configuration](Radio#user-content-input-configuration)
   * [How to Calibrate](Radio#user-content-how-to-calibrate)
-* Robot Operation
-  * Calibration Procedure
+* [[Robot Operation]]
+  * [Calibration Procedure](Robot-Operation#user-content-calibration-procedure)
   * Startup Procedure
   * Homing Procedure
   * Emergency Stop
