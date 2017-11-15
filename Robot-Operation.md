@@ -25,8 +25,8 @@ Robot calibration saves the zero position of each encoder relative to a known ph
 9. When the legs are parallel, tighten the screws from the bottom of the jig. 
 10. Move the toes downward all the way against the hard-stop. Since the toes will extend below the bottom of the calibration jig in this position, prop the back of the jig up on a small object. Do not prop it too high, as subjecting the leg compressing DOF to gravity will compress the springs and cause an offset in calibration. In the final configuration, the robot should look like the pictures below
 
-<img src="../wiki/Images/CalibFig6.png" width="449" height="350" />
-<img src="../wiki/Images/CalibFig7.png" width="325" height="350" />
+<img src="../wiki/Images/CalibFig6.png" width="385" height="300" />
+<img src="../wiki/Images/CalibFig7.png" width="279" height="300" />
 
 11. Replace the battery, plug in a USB drive with the calibration model loaded (this was provided with the software package), and turn on the robot
 12. Calibration should take less than a minute. To check progress, you can connect to the robot via Simulink Real Time Explorer (instructions [here](Setting-Up-Development-PC)). If Cassie is set up as a target PC in slrtexplr, you can type the following from the Matlab command window to view the screen: 
