@@ -24,7 +24,7 @@ The baseline telemetry screen (as shown in the third row above) gives basic info
 * Errors are events that will make the robot stop functioning, and are generally unrecoverable events. Examples include critical battery level, ethercat errors, and critical temperatures. 
 Any time a warning is received by the radio, a chime will sound to draw attention to it, and will continue to sound every minute until there are no errors or warnings active.
 
-If the **PAGE** button is pressed (not held) while on the basic Cassie status page, the radio will display a set of 9 feedback signals that are set by the customer’s control code. In the control code, a 9 element array can be written to the CassieInputs object via *inputs.setRadioChannels(value)*, and will be displayed on this screen. This values are displayed as integers so you will have to scale your values accordingly.
+If the **PAGE** button is pressed (not held) while on the basic Cassie status page, the radio will display a set of 9 feedback signals that are set by the customer’s control code. In the control code, a 9 element array can be written to the CassieInputs object via *inputs.setRadioChannels(value)*, and will be displayed on the screen shown below. This values are displayed as integers so you will have to scale your values accordingly.
 
 [[Images/Radio-secondary-telemetry.jpg]]
 

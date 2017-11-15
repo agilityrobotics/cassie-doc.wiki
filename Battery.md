@@ -6,8 +6,16 @@
 
 # Charger Operation
 
-* When connecting the battery to the charger, **ALWAYS** connect the power cable first then the data cable.
-* When disconnecting the battery from the charger, **ALWAYS** disconnect the data cable first then the power cable.
+| LED Pattern | Meaning |
+|-------------|---------|
+| Red/Green Flashing | BMS Connected; Battery Terminals Disconnected |
+| Quick Red Flashing | Charge Cycle Beginning |
+| Solid Red | Constant Current (SoC < 85%) |
+| Red Flashing | Constant Voltage (SoC > 85%) |
+| Solid Yellow | Equalize Stage |
+| Solid Green | Charge Cycle Done/No Battery Connected |
+
+* When connecting or disconnecting the battery from the charger, **ALWAYS** connect/disconnect the data cable first then the power cable.
 * **DO NOT** unplug the power cable if charger indicator is not green.
 * **DO NOT** use any charger other than the one provided with Cassie.
 * **DO** charge in an open and well ventilated area away from bystanders.

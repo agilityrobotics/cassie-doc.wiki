@@ -43,8 +43,13 @@ User Manual
   * Shutdown Procedure
 
 ### Software
-* Creating Standalone Application
-* Getting and Processing Log Data
+* [[Creating Standalone Application]]
+  * [R2016b](Creating-Standalone-Application#user-content-r2016b)
+  * [Changes With R2017b](Creating-Standalone-Application#user-content-changes-with-r2017b)
+* [[Getting and Processing Log Data]]
+  *  [Creating a Blank SLRT USB](Getting-and-Processing-Log-Data#user-content-creating-a-blank-slrt-usb)
+  *  [Copying Files From Target Computer](Getting-and-Processing-Log-Data#user-content-copying-files-from-target-computer)
+  *  [Processing Log Data](Getting-and-Processing-Log-Data#user-content-processing-log-data)
 
 ### Maintenance
 * [[Recommended Tools]]
