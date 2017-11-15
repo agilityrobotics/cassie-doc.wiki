@@ -1,5 +1,5 @@
 # When to remove shells
-In general, the shells should only be removed when specifically called for by a page on this wiki or by support personnel. The exception to this is the rear shell, which protects the battery. This will need to be removed in order to remove the battery for charging.  
+In general, the shells should only be removed when specifically called for by a page on this wiki or by support personnel. The exception to this is the rear shell, which protects the battery and will need to be removed to access the battery for charging.  
 **NOTICE: All shells should be properly installed at any time the robot is standing or walking**
 
 # Front Shell
