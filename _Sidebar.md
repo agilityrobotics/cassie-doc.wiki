@@ -41,6 +41,13 @@ User Manual
   * Homing Procedure
   * Emergency Stop
   * Shutdown Procedure
+* [[Removing Protective Shells]]
+  * [Front Shell](Removing-Protective-Shells#user-content-front-shell)
+  * [Shoulder Shells](Removing-Protective-Shells#user-content-shoulder-shells)
+  * [Rear Shell](Removing-Protective-Shells#user-content-rear-shell)
+  * [Thigh Shells](Removing-Protective-Shells#user-content-thigh-shells)
+  * [Shin Shells](Removing-Protective-Shells#user-content-shin-shells)
+  * [Tarsus Shells](Removing-Protective-Shells#user-content-tarsus-shells)
 
 ### Software
 * [[Creating Standalone Application]]
