@@ -11,9 +11,20 @@
   
 ### [[STL Meshes|STL Meshes]]  
 
----   
+---
   
 ### General Information
+
+Inertia matrices represent the inertia tensor at the mass-center of a body and aligned with body coordinates.
+Since the inertia tensor is symmetric, we use a length-6 vector of its independent components in the form `[Ixx Iyy Izz Ixy Ixz Iyz]`, which is indexed into its matrix form in the order:
+```
+Ic = [1 4 5
+      . 2 6
+      . . 3]
+```
+Center of Mass position is in the form `[x y z]` in body coordinates.
+
+Position and orientation of each body is relative to the parent's coordinate system.
 
 Robot-forward along the X axis (red).
 Robot-up along the Z axis (blue).
