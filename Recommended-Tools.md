@@ -39,7 +39,7 @@ There are four main types of electrical connections made in Cassie, each with th
   * [Crimps](https://www.digikey.com/product-detail/en/cinch-connectivity-solutions-aim-cambridge/32-5998UL/J10089-ND/2096751)
   * [Crimper](https://www.digikey.com/product-detail/en/jonard-tools/UC-864/K582-ND/3880239)
 
-A few Cassie components require other crimping solutions for a single connections.
+A few Cassie components require other crimping solutions for a single connection.
 * VectorNav VN-100: ***Harwin Datamate*** *(1 housing per robot)*
   * [Housing/Crimps](https://www.digikey.com/product-detail/en/harwin-inc/M80-4801005/952-2056-ND/3728020)
   * [Pre-Crimped Wires](https://www.digikey.com/product-detail/en/harwin-inc/M80-9110099/952-2981-ND/4953226)
