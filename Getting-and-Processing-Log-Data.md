@@ -28,6 +28,15 @@ After resetting the connection, repeat steps 5-8 above. If the problem persists,
 ## Copying data from a target with a model running
 This process can also be performed on a target PC running any model. **Make sure that the robot is not turned off after an experiment, as a reset will overwrite all of the log files.** While the electronics are all still running (turn off motor power), connect Cassie to the development computer using an ethernet cable, and follow steps 5-8 above. The only difference is that there should be an application under the **Applications** section in the SLRT Explorer. Make sure that the application is stopped (press the stop icon) before transferring files.
 
+## Copying data from a target via USB drive
+Alternatively, you can copy data using a batch script and FreeDOS on a USB flash drive. To do so, follow these steps:
+1. Create a FreeDOS bootable USB flash drive as described in [[Creating Standalone Application]]
+2. Copy [doslfn.com](../raw/master/Scripts/FREEDOS-autoexecs/doslfn.com) to the USB drive
+3. Copy [DataLogTransfer.bat](../raw/master/Scripts/FREEDOS-autoexecs/DataLogTransfer.bat) to the USB drive
+4. Rename DataLogTransfer.bat to autoexec.bat
+5. Plug the USB drive into the target PC and turn it on
+6. When you hear 5 consecutive beeps, the files have finished being copied to the flash drive and have been deleted from the target PC hard drive
+
 # Processing Log Data
 The Cassie Real Time Subsystem produces 4 different log files during operation: *message.dat*, *energy.dat*, *outputs.dat*, and *inputs.dat*. For quick plotting of the data, use the included '''loadFileScopeData''' function, which will plot all of the data as long as the log files are on the path. *Note:* this function will only work if the log files still have the default names.  
 
