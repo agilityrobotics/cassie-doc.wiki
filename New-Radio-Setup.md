@@ -1,0 +1,1 @@
+This page will explain how to configure a new Taranis X9D Plus radio for Cassie.
