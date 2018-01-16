@@ -60,7 +60,9 @@ User Manual
 
 ### Maintenance
 * [[Recommended Tools]]
+<!---
 * [[New Radio Setup]]
+-->
 * [[Firmware]]
   * [Updating Battery Firmware](Firmware#user-content-updating-battery-firmware)
   * [Updating Medulla Firmware](Firmware#user-content-updating-medulla-firmware)
