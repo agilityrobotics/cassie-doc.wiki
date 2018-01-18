@@ -6,8 +6,8 @@ This document covers the procedure for updating the firmware on the [FrSky Taran
 * Open the _CassieModel.eepe_ file
 * On the left hand side of the Companion, there are three download icons (denoted by red downward arrows) for downloading model and settings, radio backup, and firmware. Select each in turn, and specify either _TaranisFirmware.bin_ or _RadioBackup.bin_ as appropriate from the Companion Files folder. (The model and settings will be downloaded from the open _CassieModel.eepe_ file)
 * When updating the firmware, the opening splash screen can be changed by selecting the "Use another start screen" radio button, and selecting the _FrSkyAgilityLogo.bmp_ file.
-* Next, press the "SD Card Synchronization" button in the top menu and select the unzipped SD Card Image for the "Local Folder" (The SD Card packaged with the Taranis is prone to failure and we would recommend replacing it with a higher quality card).
-* Finally (Do this step last), calibrate the analog inputs on the radio by holding the menu button until the RADIO SETUP screen shows, and pressing PAGE until you get to page 9. Press enter to start the calibration process. First it will find the neutral positions, and then you should move through the entire range of motion for each input.
+* Next, press the "SD Card Synchronization" button in the top menu and select the unzipped SD Card Image for the "Local Folder". The SD Card packaged with the Taranis is prone to failure and we would recommend replacing it with a higher quality card. The SD Card can be found in the battery compartment on the back of the radio.
+* Finally (Do this step last), calibrate the analog inputs on the radio by following the instructions [here](https://github.com/agilityrobotics/agility-cassie-doc/wiki/Radio#how-to-calibrate).
 
 # Pairing the Radio with the Receiver
 * Disconnect all wires from the receiver
