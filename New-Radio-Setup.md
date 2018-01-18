@@ -11,13 +11,11 @@ This document covers the procedure for updating the firmware on the [FrSky Taran
 
 # Pairing the Radio with the Receiver
 * Disconnect all wires from the receiver
-* Use the jumpers that came with the receiver to channels 1/2 and 3/4 along the top row, and connector 3 (Red, Black, Orange) into one of the bottom sockets, as shown in the pictures below.    
-* Make sure the the transmission mode is set to D16 in the radio profile (press menu once and then page once to get to the model setup screen, then scroll down until you see the Internal RF settings
-* Binding Procedure
-* Press [bind] in the radio menu (same menu as the Internal RF settings)
-* Press and hold down the F/S button on the receiver
-* Power on the receiver via Cassie’s logic power
-* Wait for the radio to beep and for the receiver to blink red. This will happen quickly, and the radio will not stop periodically beeping
+* Use 100mil jumpers to connect channels 1 to 2 and 3 to 4 along the top row, and reattach the fully populated connector (Red, Black, Orange) into one of the bottom sockets, as shown in the pictures below.
+* Press and hold down the F/S button on the receiver while turning on Cassie's logic power. The "LED" indicator should have both green and red LEDs illuminated.
+* Press the menu button on the radio, followed by the page button. You should see the "MODEL SETUP" page on the radio screen.
+* Scroll down using the "+" and "-" buttons until the "[Bind]" option is highlighted.
+* Press the "ENT" button on the radio. Wait for the radio to beep and for the receiver's red LED to begin blinking. This will happen quickly, and the radio will not stop periodically beeping
 * Power off the receiver
 * Reconnect the wires in the standard configuration and remove the jumpers from the receiver
-* Done!
+* Your Taranis X9D-Plus is now paired with your Cassie machine and ready for operation.
