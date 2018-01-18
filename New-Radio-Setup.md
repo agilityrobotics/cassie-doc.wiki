@@ -1,4 +1,4 @@
-This document covers the procedure for updating the firmware on the FrSky Taranis X9D-Plus radio, and setting it up to work with the receiver in Cassie.
+This document covers the procedure for updating the firmware on the [FrSky Taranis X9D-Plus](https://www.amazon.com/FrSky-Taranis-16-channel-2-4ghz-Transmitter/dp/B00MYORSW8) radio, and setting it up to work with the receiver in Cassie.
 
 # Setting up Radio
 * Put the radio in firmware update mode (press the two horizontal trim buttons toward center and turn on the power switch), and attach to a computer with a USB cable
