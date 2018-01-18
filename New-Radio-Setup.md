@@ -2,7 +2,7 @@ This document covers the procedure for updating the firmware on the FrSky Tarani
 
 # Setting up Radio
 * Put the radio in firmware update mode (press the two horizontal trim buttons toward center and turn on the power switch), and attach to a computer with a USB cable
-* Open the OpenTX Companion Software and load the CassieModel.eepe file from the Companion Files folder in the drive. 
+* Open the [OpenTX Companion Software](http://www.open-tx.org/2017/12/16/opentx-2.2.1) and load the CassieModel.eepe file from the Companion Files folder in the drive. 
 * On the left hand side of the Companion, there are three download icons (denoted by red downward arrows) for downloading model and settings, radio backup, and firmware. Select each in turn, and specify either TaranisFirmware.bin or RadioBackup.bin as appropriate from the Companion Files folder. The model and settings will be downloaded from the open profile (CassieModel.eepe). 
 * The opening splash screen can be changed through the firmware download dialogue. Select the FrSkyAgilityLogo.bmp from the Companion Files folder.
 * Navigate to the SD card folder drive and replace all folders and files with the ones in SD Card Image folder
