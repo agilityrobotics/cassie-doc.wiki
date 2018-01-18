@@ -11,7 +11,7 @@ This document covers the procedure for updating the firmware on the [FrSky Taran
 # Pairing the Radio with the Receiver
 * Disconnect all wires from the receiver
 * Use 100mil jumpers to connect channels 1 to 2 and 3 to 4 along the top row, and reattach the fully populated connector (Red, Black, Orange) into one of the bottom sockets, as shown in the pictures below
-<img src="../wiki/Images/Radio Setup Jumpers.jpg" width="584" height="264" />
+<img src="../wiki/Images/Radio Setup Jumpers.png" width="584" height="264" />
 * Press and hold down the F/S button on the receiver while turning on Cassie's logic power. The "LED" indicator should have both green and red LEDs illuminated
 * Press the menu button on the radio, followed by the page button. You should see the "MODEL SETUP" page on the radio screen
 * Scroll down using the "+" and "-" buttons until the "[Bind]" option is highlighted
