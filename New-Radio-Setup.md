@@ -9,7 +9,7 @@ This document covers the procedure for updating the firmware on the [FrSky Taran
 * Finally (Do this step last), calibrate the analog inputs on the radio by following the instructions [here](https://github.com/agilityrobotics/agility-cassie-doc/wiki/Radio#user-content-how-to-calibrate)
 
 # Pairing the Radio with the Receiver
-* Disconnect all wires from the receiver
+* Disconnect all wires from the receiver (Remember where they went!)
 * Use 100mil jumpers to connect channels 1 to 2 and 3 to 4 along the top row, and reattach the fully populated connector (Red, Black, Orange) into one of the bottom sockets, as shown in the pictures below
 <img src="../wiki/Images/Radio Setup Jumpers.png" width="584" height="264" />
 
