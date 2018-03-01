@@ -78,6 +78,8 @@ The motor-transmission assemblies do not contain any user serviceable parts.
 
 > ⚠ **WARNING**: Chemical exposure: If the battery is leaking, do not allow the liquid to come into contact with skin or eyes. In the event of exposure, seek medical attention immediately.
 
+> ⚠ **WARNING**: Chemical exposure: Vermiculite is used as packing material for the battery and is mildly hazardous. When packing or unpacking the battery, an N95 respirator should be worn and any spilled vermiculite should be wiped up with a damp cloth.
+
 > **NOTICE**: When not in use or charging, store the battery in its shipping container away from flammable materials.
 
 > **NOTICE**: The battery should not be disposed of with municipal trash or recycling. Contact your local authorities for proper disposal procedures.
