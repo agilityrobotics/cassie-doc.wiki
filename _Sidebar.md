@@ -4,6 +4,8 @@ User Manual
 =============
 ### [[Home]]
 
+### [Submit a Support Request](https://goo.gl/forms/nnhlWmZGK3ostnP42)
+
 ### [[Safety]]
 * [Introduction](Safety#user-content-introduction)
 * [Limitation of Liability](Safety#user-content-limitation-of-liability)
