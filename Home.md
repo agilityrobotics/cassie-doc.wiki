@@ -9,5 +9,3 @@ Use the sidebar to the right for the main navigation and browsing through the di
 # Safety Notice
 > ⚠ **WARNING**: To reduce risk of injury or damage, make sure you have read and understand the safety section. Make sure to follow the listed safety precautions at all times.
 
-# [Submit a Support Request](https://goo.gl/forms/nnhlWmZGK3ostnP42)
-
