@@ -35,7 +35,9 @@ Alternatively, you can copy data using a batch script and FreeDOS on a USB flash
 3. Copy [DataLogTransfer.bat](../raw/master/Scripts/FREEDOS-autoexecs/DataLogTransfer.bat) to the USB drive
 4. Rename DataLogTransfer.bat to autoexec.bat
 5. Plug the USB drive into the target PC and turn it on
-6. When you hear 5 consecutive beeps, the files have finished being copied to the flash drive and have been deleted from the target PC hard drive
+6. When you hear consecutive beeps, the files have finished being copied to the LOGS folder on the flash drive and have been deleted from the target PC hard drive
+
+This batch script will copy all .dat, .txt, and .bin files on the target hard drive to the LOGS folder of the flash drive. **NOTE: This will also delete all log files, so make sure you back them up before erasing them from the flash drive**
 
 # Processing Log Data
 The Cassie Real Time Subsystem produces 4 different log files during operation: *message.dat*, *energy.dat*, *outputs.dat*, and *inputs.dat*. For quick plotting of the data, use the included '''loadFileScopeData''' function, which will plot all of the data as long as the log files are on the path. *Note:* this function will only work if the log files still have the default names.  
