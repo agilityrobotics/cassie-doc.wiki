@@ -1,4 +1,4 @@
-The process of compiling a Simulink model to run as a standalone application on a flash drive is described in detail in [this Simulink documentation page](https://www.mathworks.com/help/releases/R2016b/xpc/gs/embedded-target-boot-method.html). The procedure is summarized below, but the most complete information is found in the documentation. 
+The process of compiling a Simulink model to run as a standalone application on a flash drive is described in detail in [this Simulink documentation page](https://www.mathworks.com/help/releases/R2016b/xpc/gs/embedded-target-boot-method.html). The procedure is summarized below, along with some workarounds required for our use-case to work with r2017b. 
 
 # Preparing the USB Drive
 * Follow the procedure in [[Setting Up Development PC]]
