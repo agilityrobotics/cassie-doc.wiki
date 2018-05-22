@@ -1,6 +1,6 @@
 ## Pelvis Mounting Holes
 * [Drawing](../raw/master/Drawings/pelvisMounting.PDF) 
-* [STEP](../raw/master/Drawings/pelvisMounting.STEP)
+* [STEP](../raw/master/Drawings/PelvisMounting.STEP)
 
 ## Testing Stand
 * [Drawing](../raw/master/Drawings/CassieStand.PDF)
