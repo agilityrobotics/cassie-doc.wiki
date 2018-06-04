@@ -54,3 +54,5 @@ If you are using the calibration software released June 2018, you can check the 
 12. The motor torques will ramp up over 8 seconds. Use this time to make sure the robot is doing what you expect it to. If anything looks strange, toggle STO and debug.
 
 # Homing Procedure
+Video demonstration coming soon
+
