@@ -39,7 +39,7 @@ User Manual
   * [How to Calibrate](Radio#user-content-how-to-calibrate)
 * [[Robot Operation]]
   * [Calibration Procedure](Robot-Operation#user-content-calibration-procedure)
-  * [Startup Procedure](Startup-Procedure#user-content-calibration-procedure)
+  * [Startup Procedure](Robot-Operation#user-content-startup-procedure)
   * Homing Procedure
   * Emergency Stop
   * Shutdown Procedure
