@@ -47,7 +47,7 @@ If you are using the calibration software released June 2018, you can check the 
 5. Turn on logic power (the small switch)
 6. Turn on the remote control and long-press the PAGE button to get to the Cassie telemetry screen. If the robot logic power is on, you should see text saying "Cassie Connected, waiting for data"
 7. Wait for the computers to boot. When the development computer boots, the telemetry screen will change to display the Agility logo, state of charge, and error messages.
-8. Perform the [homing procedure] (outlined below)
+8. Perform the [homing procedure](Robot-Operation#user-content-homing-procedure) (outlined below)
 9. Check that everything looks good: e.g. there are no errors, the robot is in a good starting position, and the STO is on.
 10. Turn on motor power (large switch).
 11. Enable the robot by toggling the STO switch. 
