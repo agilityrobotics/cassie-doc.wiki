@@ -56,3 +56,14 @@ If you are using the calibration software released June 2018, you can check the 
 # Homing Procedure
 Video demonstration coming soon
 
+# Emergency Stop
+The emergency stop is triggered by the SA switch on the remote control, which is marked in red. Moving this switch to a value of 1 (topmost position) will immediately turn off torque to all motors, so only do so in an emergency or if the robot is supported. Our test controller also uses the HS switch on the remote as a "soft" STO, in that it will turn the motors into dampers as long as it is held down. This will make the robot collapse more gently than if the STO is used. We recommend programming something similar to this in any custom controllers. 
+It is important to note that the connection to the controller itself is not fail-safe. In other words, if the robot loses connection to the controller for any reason, the ability to emergency stop will be lost. The connection between the remote control and the receiver is incredibly robust, but you should keep this limitation in mind if you find your connection to be intermittent beyond the controller's minimum distance of about 2-3 feet. 
+Below are a few ways the STO switch interacts with the safeties and test controller:
+* After enabling the robot (turning off the STO), there will be an 8 second period where the torques in the motor are slowly ramped up to their commanded values. 
+* If the robot is started with the STO disabled, the software will disable the robot until the STO is toggled on and then off again
+* If the robot falls or is inverted, the software will not allow torques to the motors until a soft-stop is triggered by pressing the HS switch on the receiver. This resets the error flag.
+
+# Shutdown Procedure
+To shutdown the robot, move it under a gantry and affix a safety cord. When in standing mode, lower the leg height until it is hanging from the safety cord, then trigger STO. Once STO is enabled you can turn off motor power (large switch) followed by logic power (small switch). If you want to copy log data from the robot, make sure to remove any Cassie Model USB drives, as they will erase all log data when the computer boots. Instead, copy the files using one of [these methods](Getting-and-Processing-Log-Data) before running any models. 
+
