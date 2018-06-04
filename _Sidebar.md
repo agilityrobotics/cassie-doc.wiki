@@ -40,9 +40,9 @@ User Manual
 * [[Robot Operation]]
   * [Calibration Procedure](Robot-Operation#user-content-calibration-procedure)
   * [Startup Procedure](Robot-Operation#user-content-startup-procedure)
-  * Homing Procedure
-  * Emergency Stop
-  * Shutdown Procedure
+  * [Homing Procedure](Robot-Operation#user-content-homing-procedure)
+  * [Emergency Stop](Robot-Operation#user-content-emergency-stop)
+  * [Shutdown Procedure](Robot-Operation#user-content-shutdown-procedure)
 * [[Removing Protective Shells]]
   * [Front Shell](Removing-Protective-Shells#user-content-front-shell)
   * [Shoulder Shells](Removing-Protective-Shells#user-content-shoulder-shells)
