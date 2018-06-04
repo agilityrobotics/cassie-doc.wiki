@@ -37,3 +37,18 @@ tg.viewTargetScreen;
   
 When calibration is complete, there will be a message on the screen indicating calibration was successful. If you do not see the message after a minute, make sure the model you are using is correct. If you still have issues, seek assistance from Agility support. 
 
+If you are using the calibration software released June 2018, you can check the calibration status with the radio. From the Cassie telemetry screen, press the PAGE button once. When calibration is successfully completed, the upper right signal will change to 1.
+
+# Startup Procedure
+1. Clip in the battery to the front of the robot. Make sure both switches are in the off position before connecting the power and data lines.
+2. Replace the front shell
+3. Insert the USB stick with desired control code into the slot for the development computer. The USB slots correspond to the stack order in the pelvis. For Gen. 1 Cassies (Fall 2017), the development computer is closer to the middle of the pelvis and the user computer is farther in the backward direction. For Gen. 2 Cassies (Spring 2018), this order is reversed.
+4. If you are iterating on code through the host-target interface or transferring data, make sure the host computer is connected the the robot via the Ethernet jack on the top of the robot.
+5. Turn on logic power (the small switch)
+6. Turn on the remote control and long-press the PAGE button to get to the Cassie telemetry screen. If the robot logic power is on, you should see text saying "Cassie Connected, waiting for data"
+7. Wait for the computers to boot. When the development computer boots, the telemetry screen will change to display the Agility logo, state of charge, and error messages.
+8. Perform the homing procedure (outlined below)
+9. Check that everything looks good: e.g. there are no errors, the robot is in a good starting position, and the STO is on.
+10. Turn on motor power (large switch).
+11. Enable the robot by toggling the STO switch. 
+12. The motor torques will ramp up over 8 seconds. Use this time to make sure the robot is doing what you expect it to. If anything looks strange, toggle STO and debug.
