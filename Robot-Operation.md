@@ -54,7 +54,9 @@ If you are using the calibration software released June 2018, you can check the 
 12. The motor torques will ramp up over 8 seconds. Use this time to make sure the robot is doing what you expect it to. If anything looks strange, toggle STO and debug.
 
 # Homing Procedure
-Video demonstration coming soon
+Wait until the telemetry screen shows up on the radio. Before you turn STO off or turn on motor power, move the robot such that the calibration sensors are triggered as shown in the video linked below. As you calibrate each joint, the corresponding radio message will disappear. Homing the knees can be problematic: if the message on the radio does not disappear, make sure to squeeze the leg into the crouched position. You can get extra leverage by pressing down on the gimbal shells from the top. If you calibrate in the crouched position, it is possible you will trip the orientation safeties. As a precaution, once the robot has been moved back into the crouched position and before you turn on motor power, toggle the SH switch on the radio back and forth once. 
+
+Video demonstration can be downloaded [here] (Videos/cassie-calibration.mov). 
 
 # Emergency Stop
 The emergency stop is triggered by the SA switch on the remote control, which is marked in red. Moving this switch to a value of 1 (topmost position) will immediately turn off torque to all motors, so only do so in an emergency or if the robot is supported. Our test controller also uses the HS switch on the remote as a "soft" STO, in that it will turn the motors into dampers as long as it is held down. This will make the robot collapse more gently than if the STO is used. We recommend programming something similar to this in any custom controllers. 
