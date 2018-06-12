@@ -19,3 +19,12 @@ The process of compiling a Simulink model to run as a standalone application on 
   * model.mldatx
 * Set the target computer's BIOS settings to boot first from the flash drive (This has already been done by Agility, and is only required for setting up new targets)
 * Plug the flash drive into the target computer USB port and power on
+
+# Notes and Best Practices
+
+We have observed that Simulink Real-Time occasionally produces builds with an incorrect EtherCAT configuration, and one of the symptoms is that the battery status indicator on the radio displays a nonsense value (such as 231%). To avoid this, take the following steps before building a model:
+  1. Clear the Cache and Code directories created by the Simulink Real-Time build processes
+  2. Press ctrl-D on the Simulink model to update the diagram
+  3. Start the build
+
+We recommend using this procedure as a best practice to ensure a proper build.
