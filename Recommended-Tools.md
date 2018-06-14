@@ -4,6 +4,23 @@ Below is a list of all recommended tools for maintaining and repairing a Cassie 
 * Metric and standard hex key sets.
   * We recommend a set of T-Handles for better torque feedback to reduce the chance of stripping any screws and a set of L-Handles for hard to reach spots.
 * Screwdriver set with a good range of sizes.
+## Spare parts
+Vibrations caused by walking with Cassie can cause many of the exterior screws to work loose over time. You should periodically check all visible screws and tighten them if they are loose. If you lose any of these screws, consult the list below to order spares. 
+* Toe actuator cover screws, Mcmaster 91294A012, QTY 16/robot
+* Toe output crank screws, Mcmaster 90128A183, QTY 24/robot
+* Thigh cover screws, small, Mcmaster 90128A184, QTY 32/robot
+* Thigh cover screws, large, Mcmaster 95263A134, QTY 8/robot
+* Connecting rod shoulder screw, Mcmaster 90337A197, QTY 6/robot
+* Gimbal cover screws, Mcmaster 95263A146, QTY 12/robot
+* Pelvis rear cover screws, Mcmaster 91306A661, QTY 4/robot
+* Shoulder shell screws, Mcmaster 91294A239, QTY 8/robot
+* Top interface panel screws, Mcmaster 91263A821, QTY 8/robot
+* Handle screws, Mcmaster 92290A320, QTY 4/robot
+* Pelvis mounting screws, Mcmaster 91294A239, QTY 4/robot
+* Knee calibration screws, Mcmaster 91294A288, QTY 4/robot
+* Drive connecting screws, Mcmaster 90128A264, QTY 24/robot
+* Drive connecting lock washers, Mcmaster 91111A129, QTY 24/robot
+
 
 # Electrical
 * A digital multi-meter and oscilloscope/logic analyzer can be useful for troubleshooting.
