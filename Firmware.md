@@ -58,8 +58,8 @@ Once the programming cable is made you can begin the following procedure:
 
 # Updating Medulla ESI  
   
-**[Latest Pelvis Medulla ESI](../raw/master/Firmware/medulla_pelvis.bin)**  
-**[Latest Leg Medulla ESI](../raw/master/Firmware/medulla_leg.bin)**  
+**[Latest Pelvis Medulla ESI](../raw/master/Firmware/medulla-pelvis.bin)**  
+**[Latest Leg Medulla ESI](../raw/master/Firmware/medulla-leg.bin)**  
 
 ESI files have ".bin" extensions and are uploaded to the Medulla using the [ET9000 EtherCAT Configurator](https://www.beckhoff.com/english.asp?ethercat/et9000.htm) software.
 
