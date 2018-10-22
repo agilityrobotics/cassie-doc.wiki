@@ -84,6 +84,9 @@ ESI files have ".bin" extensions and are uploaded to the Medulla using the [ET90
 
 <img src="../wiki/Images/Online Window.png" width="634" height="529" />
 
+* Slave PDOs can now be viewed by expanding the menu using the "+" button next to the desired slave
+  * Medulla PDOs will update in real-time (with considerable filtering) but Twitters will not
+
 * Select the slave you would like to reprogram
   * Navigate to the **EtherCAT** window, and open the **Advanced Settings...**.
   * Expand the **ESC Access** list.
