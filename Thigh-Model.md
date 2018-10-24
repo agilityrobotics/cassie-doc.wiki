@@ -9,8 +9,6 @@
   
 --- [[Abduction/Yaw Motors|Abduction and Yaw Motors]] --- [[Hip/Knee Motors|Hip and Knee Motors]] --- [[Toe Motor|Toe Motor]] ---  
   
-### [[STL Meshes|STL Meshes]]  
-
 ---   
 
 ## Thigh
