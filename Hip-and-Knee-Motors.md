@@ -9,8 +9,6 @@
   
 --- [[Abduction/Yaw Motors|Abduction and Yaw Motors]] --- Hip/Knee Motors --- [[Toe Motor|Toe Motor]] ---  
   
-### [[STL Meshes|STL Meshes]]  
-
 ---   
 
 ## Hip/Knee Motor Specs  
