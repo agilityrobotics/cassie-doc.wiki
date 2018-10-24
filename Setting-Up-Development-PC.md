@@ -1,13 +1,13 @@
 # Requirements
 
 * Windows 10
-* MATLAB 2016b
-  * MATLAB 9.1
-  * Simulink 8.8
-  * Simscape 4.1
-  * Simulink Coder 8.11
-  * Simulink Real-Time 6.5
-  * (Optional) Symbolic Math Toolbox 7.1
+* MATLAB 2017b
+  * MATLAB 9.3
+  * Simulink 9.0
+  * Simscape 4.3
+  * Simulink Coder 8.13
+  * Simulink Real-Time 6.7
+  * (Optional) Symbolic Math Toolbox 8.0
 * Supported Compiler (https://www.mathworks.com/support/compilers.html)
   * Microsoft Visual C++ 2015 Professional
 
