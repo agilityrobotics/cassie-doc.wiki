@@ -4,7 +4,7 @@ User Manual
 =============
 ### [[Home]]
 
-### [Submit a Support Request](https://goo.gl/forms/nnhlWmZGK3ostnP42)
+### [Submit a Support Request](https://agilityrobotics.atlassian.net/servicedesk/customer/portal/1)
 
 ### [[Safety]]
 * [Introduction](Safety#user-content-introduction)
