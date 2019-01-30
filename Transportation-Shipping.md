@@ -15,7 +15,7 @@ When transporting the battery anywhere:
 * Remove the battery from the robot
 * Place the battery in a large zipper-sealed plastic bag
 * Pack the battery in the steel drum that it was shipped in, and surround it on all sides with vermiculite (the tan colored packing material in the drum
-> ⚠ **WARNING**: Always be in a well ventilated area and wear a dust mask when handling vermiculite. The material is not toxic, but the dust can be harmful when inhaled
+> ⚠ **WARNING**: Chemical exposure: Vermiculite is used as packing material for the battery and is mildly hazardous. When packing or unpacking the battery, an N95 respirator should be worn and any spilled vermiculite should be wiped up with a damp cloth.
 
 ## Battery Shipping:
 * Follow the packing steps above
