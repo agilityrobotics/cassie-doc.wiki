@@ -72,6 +72,6 @@ User Manual
 * [[Checking Battery Health]]
 
 ### Reference
-  * Transportation
+  * [[Transportation/Shipping]]
   * [[Kinematic Model]]
   * [[Mechanical Drawings]]
