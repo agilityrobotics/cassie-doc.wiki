@@ -15,7 +15,7 @@
 | Solid Yellow | Equalize Stage |
 | Solid Green | Charge Cycle Done/No Battery Connected |
 
-* When connecting or disconnecting the battery from the charger, **ALWAYS** connect/disconnect the data cable first then the power cable.
+* When disconnecting the battery from the charger, **ALWAYS** disconnect the data cable first then the power cable.
 * **DO NOT** unplug the power cable if charger indicator is not green.
 * **DO NOT** use any charger other than the one provided with Cassie.
 * **DO** charge in an open and well ventilated area away from bystanders.
@@ -47,3 +47,8 @@ We recommend as best practice to have a sign out sheet for each battery you have
 > **[Battery Storage Policy](../raw/master/Documents/battery-storage-policy.pdf)**
 
 > **[Battery Checkout Sheet](../raw/master/Documents/battery-checkout-sheet.pdf)**
+
+# ESD Precautions
+There is a chance that Electrostatic Discharge (ESD) will damage the PCB inside the battery. To reduce the risk of damage to your pack, take the following precautions when handling your battery:
+* Before handling the battery, ground yourself by touching a large metal object, such as a desk, metal door frame, or the metal chassis of a device that is plugged into the wall.
+* When plugging the battery into the robot or charger, always plug in the large 48V power connector first, and the small data cable second. This allows the ground levels to equalize before connecting sensitive components
