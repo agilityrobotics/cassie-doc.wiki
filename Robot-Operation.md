@@ -37,7 +37,7 @@ tg.viewTargetScreen;
   
 When calibration is complete, there will be a message on the screen indicating calibration was successful. If you do not see the message after a minute, make sure the model you are using is correct. If you still have issues, seek assistance from Agility support. 
 
-If you are using the calibration software released June 2018, you can check the calibration status with the radio. From the Cassie telemetry screen, press the PAGE button once. When calibration is successfully completed, the upper right signal will change to 1.
+If you are using the calibration software released June 2018, you can check the calibration status with the radio. From the Cassie telemetry screen, press the PAGE button once. When calibration is successfully completed, the upper left signal will change to 1.
 
 # Startup Procedure
 1. Clip in the battery to the front of the robot. Make sure both switches are in the off position before connecting the power and data lines.
