@@ -30,7 +30,7 @@ Battery damage includes, but is not limited to:
 
 If a battery begins venting or catches on fire, evacuate the area and call the fire department.
 
-Battery fires can be extinguished using the same fire extinguisher as for a traditional combustible fire. **DO NOT** use a Class D extinguisher as these are meant to extinguish Lithium metal fires and will not be effective.
+Battery fires can be extinguished using a class C extinguisher. **DO NOT** use a Class D extinguisher as these are meant to extinguish Lithium metal fires and will not be effective.
 
 # Best Practices
 
