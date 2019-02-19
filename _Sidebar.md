@@ -44,6 +44,7 @@ User Manual
   * [Homing Procedure](Robot-Operation#user-content-homing-procedure)
   * [Emergency Stop](Robot-Operation#user-content-emergency-stop)
   * [Shutdown Procedure](Robot-Operation#user-content-shutdown-procedure)
+  * [Agility Locomotion Controller](Robot-Operation#user-content-agility-locomotion-controller)
 * [[Removing Protective Shells]]
   * [Front Shell](Removing-Protective-Shells#user-content-front-shell)
   * [Shoulder Shells](Removing-Protective-Shells#user-content-shoulder-shells)
