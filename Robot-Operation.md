@@ -74,7 +74,8 @@ When using the demo locomotion controller provided in the source code, the follo
 
 <img src="../wiki/Images/locomotion-controls.png" width="800" />
 
-* When disabling the STO, it is good practice to set the leg height to approximately the current (unpowered) length. Then when the soft stop finishes ramping up, you can adjust the height to max
+* When enabling the robot, it is good practice to set the leg height to approximately the current (unpowered) length. Then when the soft stop finishes ramping up, you can adjust the height to max. When starting the robot from a crouch (untethered), make sure leg length is at its lowest setting
+* Before transitioning to stepping mode, make sure the leg height is at the highest setting
 * When standing initially, it is helpful to use a hand to help stabilize the robot. During the first 8 seconds as the soft start ramps up the robot will not have enough motor power to balance and needs a little help standing up straight
 * Most of the time the step height control should be in the middle setting. Setting it to the lowest position will affect stepping stability. If you are outside or on rougher terrain you will want to adjust it to the highest setting
 * When stopping the robot due to a complete demo or in the case of something going wrong, it is preferable to use the soft shutdown switch instead of the STO. This will let the robot down more gently and reduce the risk of damage from shutdown-related falls
