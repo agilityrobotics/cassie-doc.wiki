@@ -72,7 +72,7 @@ To shutdown the robot, move it under a gantry and affix a safety cord. When in s
 # Agility Locomotion Controller
 When using the demo locomotion controller provided in the source code, the following controls are used:
 
-<img src="../wiki/Images/locomotion-controls.png" height="300" />
+<img src="../wiki/Images/locomotion-controls.png" width="600" />
 
 * When disabling the STO, it is good practice to set the leg height to approximately the current (unpowered) length. Then when the soft stop finishes ramping up, you can adjust the height to max
 * When standing initially, it is helpful to use a hand to help stabilize the robot. During the first 8 seconds as the soft start ramps up the robot will not have enough motor power to balance and needs a little help standing up straight
