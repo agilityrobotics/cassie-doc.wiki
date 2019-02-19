@@ -43,10 +43,13 @@ In order to prolong your battery life, please refer to the following tips.
 * Leaving the battery plugged into the charger will not keep the battery "topped off." To charge the battery, it must be unplugged and plugged back into the charger.
   * Batteries should be unplugged from the charger when fully charged. Because of leakage current through the charger, self-discharge will increase while it remains plugged in and "shelf-life" will significantly decrease.
 
-We recommend as best practice to have a sign out sheet for each battery you have where the state of charge and date is recorded each time a battery is used. Then when a battery is discharged below 50% it is placed on the charger, and when it has been longer than a week or so since it was used, the battery charge is checked and charged accordingly. Below are links to example policies and sign out sheets.
+We recommend as best practice to have a sign out sheet for each battery you have where the state of charge and date is recorded each time a battery is used. Then when a battery is discharged below 50% it is placed on the charger, and when it has been longer than a week or so since it was used, the battery charge is checked and charged accordingly. Below are links to example policies and sign out sheets. We have also included a safety reminder sheet that summarizes the important safety and battery health policies from this page. We recommend posting this reminder near where you store your batteries.
+
 > **[Battery Storage Policy](../raw/master/Documents/battery-storage-policy.pdf)**
 
 > **[Battery Checkout Sheet](../raw/master/Documents/battery-checkout-sheet.pdf)**
+
+> **[Battery Safety Reminder](../raw/master/Documents/batter-safety-reminder.pdf)**
 
 # ESD Precautions
 There is a chance that Electrostatic Discharge (ESD) will damage the PCB inside the battery. To reduce the risk of damage to your pack, take the following precautions when handling your battery:
