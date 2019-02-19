@@ -32,6 +32,7 @@ User Manual
   * [Charger Operation](Battery#user-content-charger-operation)
   * [Battery Damage Guidelines](Battery#user-content-battery-damage-guidelines)
   * [Best Practices](Battery#user-content-best-practices)
+  * [Checking Status](Battery#user-content-checking-status)
 * [[Radio]]
   * [Introduction](Radio#user-content-introduction)
   * [Usage](Radio#user-content-usage)
@@ -67,9 +68,6 @@ User Manual
   * [Updating Battery Firmware](Firmware#user-content-updating-battery-firmware)
   * [Updating Medulla Firmware](Firmware#user-content-updating-medulla-firmware)
   * [Updating Medulla ESI](Firmware#user-content-updating-medulla-esi)
-
-### Troubleshooting
-* [[Checking Battery Health]]
 
 ### Reference
   * [[Transportation/Shipping]]
