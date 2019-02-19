@@ -69,3 +69,12 @@ Below are a few ways the STO switch interacts with the safeties and test control
 # Shutdown Procedure
 To shutdown the robot, move it under a gantry and affix a safety cord. When in standing mode, lower the leg height until it is hanging from the safety cord, then trigger STO. Once STO is enabled you can turn off motor power (large switch) followed by logic power (small switch). If you want to copy log data from the robot, make sure to remove any Cassie Model USB drives, as they will erase all log data when the computer boots. Instead, copy the files using one of [these methods](Getting-and-Processing-Log-Data) before running any models. 
 
+# Agility Locomotion Controller
+When using the demo locomotion controller provided in the source code, the following controls are used:
+
+<img src="../wiki/Images/locomotion-controls.png" height="300" />
+
+* When disabling the STO, it is good practice to set the leg height to approximately the current (unpowered) length. Then when the soft stop finishes ramping up, you can adjust the height to max
+* When standing initially, it is helpful to use a hand to help stabilize the robot. During the first 8 seconds as the soft start ramps up the robot will not have enough motor power to balance and needs a little help standing up straight
+* Most of the time the step height control should be in the middle setting. Setting it to the lowest position will affect stepping stability. If you are outside or on rougher terrain you will want to adjust it to the highest setting
+* When stopping the robot due to a complete demo or in the case of something going wrong, it is preferable to use the soft shutdown switch instead of the STO. This will let the robot down more gently and reduce the risk of damage from shutdown-related falls
