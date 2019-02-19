@@ -49,7 +49,7 @@ We recommend as best practice to have a sign out sheet for each battery you have
 
 > **[Battery Checkout Sheet](../raw/master/Documents/battery-checkout-sheet.pdf)**
 
-> **[Battery Safety Reminder](../raw/master/Documents/batter-safety-reminder.pdf)**
+> **[Battery Safety Reminder](../raw/master/Documents/battery-safety-reminder.pdf)**
 
 # ESD Precautions
 There is a chance that Electrostatic Discharge (ESD) will damage the PCB inside the battery. To reduce the risk of damage to your pack, take the following precautions when handling your battery:
