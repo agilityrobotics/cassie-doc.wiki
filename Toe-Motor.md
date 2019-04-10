@@ -13,7 +13,7 @@
   
 ## Toe Motor Specs  
 
-**ROM**                 =  -140 to -30 deg  
+**ROM**                 =  -140 to -35 deg  
 **Gear ratio**          =   50:1 speed reduction  
 **Max motor torque**    =   0.9 N-m  
 **Max motor speed**     =   5500 rpm  
