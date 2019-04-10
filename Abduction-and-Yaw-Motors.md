@@ -13,7 +13,8 @@
 
 ## Abduction/Yaw Motor Specs
 
-**ROM**                 =  -22.5 to 22.5 deg  
+**ROM (Abduction)**     =   Max = 20 deg (away from pelvis), Min = -15 deg (towards pelvis)
+**ROM (Yaw)**           =   +/- 22 deg
 **Gear ratio**          =   25:1 speed reduction  
 **Max motor torque**    =   4.5 N-m  
 **Max motor speed**     =   2900 rpm  
