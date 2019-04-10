@@ -13,7 +13,8 @@
 
 ## Hip/Knee Motor Specs  
 
-**ROM**                 =  -50 to 80 deg  
+**ROM (Hip)**           =  -50 to 80 deg  
+**ROM (Knee)**          =  -156 to -42 deg  
 **Gear ratio**          =   16:1 speed reduction  
 **Max motor torque**    =   12.2 N-m  
 **Max motor speed**     =   1300 rpm  
