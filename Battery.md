@@ -37,9 +37,7 @@ Battery fires can be extinguished using a class ABC extinguisher. **DO NOT** use
 In order to prolong your battery life, please refer to the following tips. 
 * Depth of discharge is an important factor in the cycle life of your battery. Repeated deep cycles to 0% will negatively impact the lifetime of your pack, as will repeated shallow cycles to above 90%.
 * Storing your batteries at or below room temperature will limit self discharge and increase cycle life.
-* Your battery will lose charge per day from powering the battery management circuitry, so exercise caution storing batteries for extended periods. A fully discharged battery that is stored for more than a few days, or a fully charged battery stored for long periods may be unrecoverable. Battery revisions have improved the self-discharge according to the list below. The battery status checker script will indicate if the pack is first or second generation (make sure to download the newest version [here](../raw/master/Scripts/bms-status-checker.zip)). The generation can also be determined from the serialized sticker affixed to the pack.
-  * First generation pack (S/N AL-1383-x): ~4% per day, ~25 days to fully discharge
-  * Second generation pack (S/N AL-1417-x): ~1.3% per day, ~75 days to fully discharge
+* Your battery will lose charge per day from powering the battery management circuitry, so exercise caution storing batteries for extended periods. A fully discharged battery that is stored for more than a few days, or a fully charged battery stored for long periods may be unrecoverable. **For this reason it is very important that you check the charge of stored batteries approximately once per week.** 
 * Leaving the battery plugged into the charger will not keep the battery "topped off." To charge the battery, it must be unplugged and plugged back into the charger.
   * Batteries should be unplugged from the charger when fully charged. Because of leakage current through the charger, self-discharge will increase while it remains plugged in and "shelf-life" will significantly decrease.
 
