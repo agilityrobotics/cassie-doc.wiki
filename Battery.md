@@ -58,7 +58,13 @@ There is a chance that Electrostatic Discharge (ESD) will damage the PCB inside 
 ## Script Installation
 The scripts are stored as .zip files containing the .exe and all other required files for the script to run. Extract all of the files and run the .exe file in place to execute the script. You may get a notification stating that Windows is protecting your PC by not allowing the script to run, but clicking *"more info"* presents the option to *"Run anyway"*.
 
-> **Download Link**: [bms-status-checker.zip](../raw/master/Scripts/bms-status-checker.zip)
+> **Download Link**: [bms-status-checker.zip](../raw/master/Scripts/battery-scripts/bms-status-checker-legacy.zip)
+
+### Prototype GUI Battery Logger
+Another option for battery logging and status checking is the gui script linked below. This script has built-in log generation for tracking battery charge when batteries are checked in and out. It will also display current status of batteries in the log file. **Note:** This script is still in a prototype stage and may be buggy, but there is no danger to your batteries in using it. 
+> **Executable for Linux**: [gui-logger-linux.zip](../raw/master/Scripts/battery-scripts/gui-logger-linux.zip)
+> **Executable for Windows**: [gui-logger-windows.zip](../raw/master/Scripts/battery-scripts/gui-logger-windows.zip)
+> **README**: [README.md](../raw/master/Scripts/battery-scripts/gui-logger-README.md)
 
 ## Script Usage
 The BMSStatusChecker script presents information about the current battery state. Plug the BMS into your computer using the provided USB->Serial cable and run the script. After you select the appropriate COM port, the script will measure the voltage of each series cell group in the battery and report minimum, maximum, average and standard deviation of the cell voltages. It will also report the state of charge estimation, pack voltage, percent imbalance of the pack, battery temperature, and current measurement.  
