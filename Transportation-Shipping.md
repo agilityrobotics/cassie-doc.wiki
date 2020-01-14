@@ -9,6 +9,7 @@ For certain repairs, Agility Support may ask you to remove a piece of the robot 
 * Choose a box size that is appropriate for the component you are shipping (3-4" clearance on all sides)
 * Pack the component securely in the box with your chosen packing filling
 * Make sure that the component is not free to move within the box, and no hard points can break through the insulation or the side of the box
+* Mark the address as Attn: Agility Support RMA ###, where ### is the RMA number provided by the support engineer
 
 ## Battery Transportation:
 When transporting the battery anywhere:
