@@ -41,6 +41,7 @@ Medulla firmware files have ".elf" extensions and are flashed onto the microcont
 
 <img src="../wiki/Images/Medulla JTAG Pinout.png" width="129" height="298" />
 
+Note that the red wire is wire 1, and the pin labeled 0 in the picture above is wire 10.
 Once the programming cable is made you can begin the following procedure:
 * Plug the Picoblade cable into the AVR port on the Atmel-ICE and the target Medulla's JTAG port located near the RJ45 connector.
 
