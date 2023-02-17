@@ -1,3 +1,6 @@
+# **Note:** End of Life
+Cassie is no longer an officially supported product of Agility Robotics. This documentation will continue to be available but will no longer be updated, and technical support for existing hardware and software will no longer be available.
+
 [[Images/Cassie Crouched Render.png]]
 
 # Preface
